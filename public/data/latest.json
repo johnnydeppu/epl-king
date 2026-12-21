@@ -1,5 +1,5 @@
 {
-  "generated_at": 1797800039061,
+  "generated_at": 1797811256271,
   "match": {
     "id": "EPL-UNKNOWN",
     "kickoff_jst": "",
@@ -28,11 +28,11 @@
       "en": "Spurs end Man Utd's unbeaten run to boost European hopes",
       "text_for_match": "Spurs end Man Utd's unbeaten run to boost European hopes Julie Blakstad scores the only goal of the game to give Tottenham a win which moves the club level on points with third-placed London City Lionesses in the WSL, as Manchester United's 16-game unbeaten run under Eva Olid comes to an end. Julie Blakstad scores the only goal of the game to give Tottenham a win which moves the club level on points with third-placed London City Lionesses in the WSL, as Manchester United's 16-game unbeaten run under Eva Olid comes to an end.",
       "score_detail": {
-        "fresh": 0.9691446546145274,
+        "fresh": 0.9405023545447007,
         "trust": 1,
         "relevance": 1
       },
-      "score": 0.981
+      "score": 0.964
     },
     {
       "id": "https://bbc.co.uk/sport/football/videos/c3ewwlkrjql0o?at_medium=RSS&at_campaign=rss",
@@ -48,32 +48,11 @@
       "en": "Birmingham beat West Ham to end five-game losing run",
       "text_for_match": "Birmingham beat West Ham to end five-game losing run Chancelle Effa Effa scores the pick of the goals to help Birmingham City end their five-match losing streak, with a 2-1 win over West Ham United in the Women's Super League. Chancelle Effa Effa scores the pick of the goals to help Birmingham City end their five-match losing streak, with a 2-1 win over West Ham United in the Women's Super League.",
       "score_detail": {
-        "fresh": 0.9941127921125186,
+        "fresh": 0.9647325785815827,
         "trust": 1,
         "relevance": 0.6666666666666666
       },
-      "score": 0.963
-    },
-    {
-      "id": "https://bbc.co.uk/sport/football/videos/cxr5g11e830do?at_medium=RSS&at_campaign=rss",
-      "ts": 1797797001000,
-      "url": "https://bbc.co.uk/sport/football/videos/cxr5g11e830do?at_medium=RSS&at_campaign=rss",
-      "domain": "bbc.co.uk",
-      "trust": "bbc",
-      "tags": [
-        "負傷",
-        "好調"
-      ],
-      "players": [],
-      "ja": "Arsenal edge out five-goal contest to leave Man Utd bottom at Christmas",
-      "en": "Arsenal edge out five-goal contest to leave Man Utd bottom at Christmas",
-      "text_for_match": "Arsenal edge out five-goal contest to leave Man Utd bottom at Christmas Reigning champions Arsenal hold on for a 3-2 win over Manchester United to restore their six-point lead at the top of the Premier League and leave Mauricio Pochettino's side bottom at Christmas. Reigning champions Arsenal hold on for a 3-2 win over Manchester United to restore their six-point lead at the top of the Premier League and leave Mauricio Pochettino's side bottom at Christmas.",
-      "score_detail": {
-        "fresh": 0.9919246529620852,
-        "trust": 1,
-        "relevance": 0.6666666666666666
-      },
-      "score": 0.962
+      "score": 0.946
     },
     {
       "id": "https://bbc.co.uk/sport/football/videos/cr4gn88p23xno?at_medium=RSS&at_campaign=rss",
@@ -90,11 +69,51 @@
       "en": "Palace squander two-goal lead as Sunderland leave it late to earn point",
       "text_for_match": "Palace squander two-goal lead as Sunderland leave it late to earn point Kevin Danso's dramatic late equaliser helps Sunderland battle back from two goals down to earn a crucial point against Premier League relegation rivals Crystal Palace at the Stadium of Light. Kevin Danso's dramatic late equaliser helps Sunderland battle back from two goals down to earn a crucial point against Premier League relegation rivals Crystal Palace at the Stadium of Light.",
       "score_detail": {
-        "fresh": 0.9919166952419627,
+        "fresh": 0.962601385608757,
         "trust": 1,
         "relevance": 0.6666666666666666
       },
-      "score": 0.962
+      "score": 0.944
+    },
+    {
+      "id": "https://bbc.co.uk/sport/football/videos/c8vggrwl01ngo?at_medium=RSS&at_campaign=rss",
+      "ts": 1797800371000,
+      "url": "https://bbc.co.uk/sport/football/videos/c8vggrwl01ngo?at_medium=RSS&at_campaign=rss",
+      "domain": "bbc.co.uk",
+      "trust": "bbc",
+      "tags": [
+        "好調"
+      ],
+      "players": [],
+      "ja": "'What a guy!' Brighton fan is thrilled by Gomez's goals",
+      "en": "'What a guy!' Brighton fan is thrilled by Gomez's goals",
+      "text_for_match": "'What a guy!' Brighton fan is thrilled by Gomez's goals Brighton fan Mirzadeh is thrilled with Gomez's worldie of a goal against Ipswich. Brighton fan Mirzadeh is thrilled with Gomez's worldie of a goal against Ipswich.",
+      "score_detail": {
+        "fresh": 0.9713233323236702,
+        "trust": 1,
+        "relevance": 0.3333333333333333
+      },
+      "score": 0.916
+    },
+    {
+      "id": "https://bbc.co.uk/sport/football/videos/cxr5g11e830do?at_medium=RSS&at_campaign=rss",
+      "ts": 1797797001000,
+      "url": "https://bbc.co.uk/sport/football/videos/cxr5g11e830do?at_medium=RSS&at_campaign=rss",
+      "domain": "bbc.co.uk",
+      "trust": "bbc",
+      "tags": [
+        "好調"
+      ],
+      "players": [],
+      "ja": "Arsenal edge five-goal contest to leave Man Utd bottom at Christmas",
+      "en": "Arsenal edge five-goal contest to leave Man Utd bottom at Christmas",
+      "text_for_match": "Arsenal edge five-goal contest to leave Man Utd bottom at Christmas Reigning champions Arsenal hold on for a 3-2 win over Manchester United to restore their six-point lead at the top of the Premier League and leave Mauricio Pochettino's side bottom at Christmas. Reigning champions Arsenal hold on for a 3-2 win over Manchester United to restore their six-point lead at the top of the Premier League and leave Mauricio Pochettino's side bottom at Christmas.",
+      "score_detail": {
+        "fresh": 0.9626091081447854,
+        "trust": 1,
+        "relevance": 0.3333333333333333
+      },
+      "score": 0.911
     },
     {
       "id": "https://bbc.co.uk/sport/football/articles/c9m22nxnnl0eo?at_medium=RSS&at_campaign=rss",
@@ -110,11 +129,11 @@
       "en": "Another collapse and a worrying injury - Palace rue latest costly finale",
       "text_for_match": "Another collapse and a worrying injury - Palace rue latest costly finale Crystal Palace suffer yet another late blow in their fight for survival, conceding a late equaliser at Sunderland and losing striker Jean-Philippe Mateta to injury. Crystal Palace suffer yet another late blow in their fight for survival, conceding a late equaliser at Sunderland and losing striker Jean-Philippe Mateta to injury.",
       "score_detail": {
-        "fresh": 0.9839855795520888,
+        "fresh": 0.954904667740092,
         "trust": 1,
         "relevance": 0.3333333333333333
       },
-      "score": 0.924
+      "score": 0.906
     },
     {
       "id": "https://bbc.co.uk/sport/football/videos/cmd99dlx3enzo?at_medium=RSS&at_campaign=rss",
@@ -130,11 +149,11 @@
       "en": "'Things are just not going our way' - Frank on Sunderland draw",
       "text_for_match": "'Things are just not going our way' - Frank on Sunderland draw Crystal Palace manager Thomas Frank admits conceding another late equaliser is \"tough to take\" but insists his side will \"stand up and face\" adversity after letting a two-goal lead slip in a 2-2 draw with relegation rivals Sunderland. Crystal Palace manager Thomas Frank admits conceding another late equaliser is \"tough to take\" but insists his side will \"stand up and face\" adversity after letting a two-goal lead slip in a 2-2 draw with relegation rivals Sunderland.\n\n\n",
       "score_detail": {
-        "fresh": 0.9724962778924308,
+        "fresh": 0.9437549232602231,
         "trust": 1,
         "relevance": 0.3333333333333333
       },
-      "score": 0.917
+      "score": 0.9
     },
     {
       "id": "https://bbc.co.uk/sport/football/articles/c6399kvl4re1o?at_medium=RSS&at_campaign=rss",
@@ -150,11 +169,173 @@
       "en": "Moyes questions desire as Everton's season continues to drift",
       "text_for_match": "Moyes questions desire as Everton's season continues to drift David Moyes questions desire of Everton as they slip to defeat at Nottingham Forest to extend their winless run. David Moyes questions desire of Everton as they slip to defeat at Nottingham Forest to extend their winless run.",
       "score_detail": {
-        "fresh": 0.9709631165479093,
+        "fresh": 0.9422670732808072,
         "trust": 1,
         "relevance": 0.3333333333333333
       },
-      "score": 0.916
+      "score": 0.899
+    },
+    {
+      "id": "https://bbc.co.uk/sport/football/videos/cm4ggdll5g5do?at_medium=RSS&at_campaign=rss",
+      "ts": 1797808640000,
+      "url": "https://bbc.co.uk/sport/football/videos/cm4ggdll5g5do?at_medium=RSS&at_campaign=rss",
+      "domain": "bbc.co.uk",
+      "trust": "bbc",
+      "tags": [],
+      "players": [],
+      "ja": "Man Utd players need to acknowledge relegation battle - Rooney",
+      "en": "Man Utd players need to acknowledge relegation battle - Rooney",
+      "text_for_match": "Man Utd players need to acknowledge relegation battle - Rooney Match of the Day pundits Alan Shearer and Wayne Rooney believe Manchester United's players need to accept they are at risk of being relegated from the Premier League before they can start to turn things around under Mauricio Pochettino at Old Trafford. Match of the Day pundits Alan Shearer and Wayne Rooney believe Manchester United's players need to accept they are at risk of being relegated from the Premier League before they can start to turn things around under Mauricio Pochettino at Old Trafford.",
+      "score_detail": {
+        "fresh": 0.9930412336472259,
+        "trust": 1,
+        "relevance": 0
+      },
+      "score": 0.896
+    },
+    {
+      "id": "https://bbc.co.uk/sport/football/articles/cx8dvz2yeprdo?at_medium=RSS&at_campaign=rss",
+      "ts": 1797807298000,
+      "url": "https://bbc.co.uk/sport/football/articles/cx8dvz2yeprdo?at_medium=RSS&at_campaign=rss",
+      "domain": "bbc.co.uk",
+      "trust": "bbc",
+      "tags": [],
+      "players": [],
+      "ja": "Ipswich sack manager O'Neil after just six months",
+      "en": "Ipswich sack manager O'Neil after just six months",
+      "text_for_match": "Ipswich sack manager O'Neil after just six months Ipswich Town sack head coach Gary O'Neil after just six months in charge with the club sitting second bottom in the Premier League. Ipswich Town sack head coach Gary O'Neil after just six months in charge with the club sitting second bottom in the Premier League.",
+      "score_detail": {
+        "fresh": 0.9894838458754341,
+        "trust": 1,
+        "relevance": 0
+      },
+      "score": 0.894
+    },
+    {
+      "id": "https://bbc.co.uk/sport/football/articles/cm366new5y0jo?at_medium=RSS&at_campaign=rss",
+      "ts": 1797806921000,
+      "url": "https://bbc.co.uk/sport/football/articles/cm366new5y0jo?at_medium=RSS&at_campaign=rss",
+      "domain": "bbc.co.uk",
+      "trust": "bbc",
+      "tags": [],
+      "players": [],
+      "ja": "Bayern confident of Ngumoha deal - Monday's gossip",
+      "en": "Bayern confident of Ngumoha deal - Monday's gossip",
+      "text_for_match": "Bayern confident of Ngumoha deal - Monday's gossip Bayern Munich believe they can convince Rio Ngumoha to leave Liverpool, Juventus want a permanent Nick Woltemade deal, Atletico Madrid are eyeing Amad Diallo, plus more. Bayern Munich believe they can convince Rio Ngumoha to leave Liverpool, Juventus want a permanent Nick Woltemade deal, Atletico Madrid are eyeing Amad Diallo, plus more.",
+      "score_detail": {
+        "fresh": 0.9884867851249644,
+        "trust": 1,
+        "relevance": 0
+      },
+      "score": 0.893
+    },
+    {
+      "id": "https://bbc.co.uk/sport/football/videos/cmwyyw54wvpgo?at_medium=RSS&at_campaign=rss",
+      "ts": 1797806593000,
+      "url": "https://bbc.co.uk/sport/football/videos/cmwyyw54wvpgo?at_medium=RSS&at_campaign=rss",
+      "domain": "bbc.co.uk",
+      "trust": "bbc",
+      "tags": [],
+      "players": [],
+      "ja": "Man Utd fan: 'Something I never thought I'd say!'",
+      "en": "Man Utd fan: 'Something I never thought I'd say!'",
+      "text_for_match": "Man Utd fan: 'Something I never thought I'd say!' Manchester United fan Jay Motty faces seeing his side at the bottom of the Premier League at Christmas. Manchester United fan Jay Motty faces seeing his side at the bottom of the Premier League at Christmas.",
+      "score_detail": {
+        "fresh": 0.9876201331667187,
+        "trust": 1,
+        "relevance": 0
+      },
+      "score": 0.893
+    },
+    {
+      "id": "https://bbc.co.uk/sport/football/articles/c6800ekrn2j1o?at_medium=RSS&at_campaign=rss",
+      "ts": 1797805135000,
+      "url": "https://bbc.co.uk/sport/football/articles/c6800ekrn2j1o?at_medium=RSS&at_campaign=rss",
+      "domain": "bbc.co.uk",
+      "trust": "bbc",
+      "tags": [],
+      "players": [],
+      "ja": "State of play as European football enters winter break",
+      "en": "State of play as European football enters winter break",
+      "text_for_match": "State of play as European football enters winter break As many of Europe's top leagues pause for a winter break, BBC Sport looks at the state of play across the continent. As many of Europe's top leagues pause for a winter break, BBC Sport looks at the state of play across the continent.",
+      "score_detail": {
+        "fresh": 0.9837769458653867,
+        "trust": 1,
+        "relevance": 0
+      },
+      "score": 0.89
+    },
+    {
+      "id": "https://bbc.co.uk/sport/football/videos/c6d005vkm2k8o?at_medium=RSS&at_campaign=rss",
+      "ts": 1797803146000,
+      "url": "https://bbc.co.uk/sport/football/videos/c6d005vkm2k8o?at_medium=RSS&at_campaign=rss",
+      "domain": "bbc.co.uk",
+      "trust": "bbc",
+      "tags": [],
+      "players": [],
+      "ja": "Arsenal fan: 'One of the weirdest games I've ever watched!'",
+      "en": "Arsenal fan: 'One of the weirdest games I've ever watched!'",
+      "text_for_match": "Arsenal fan: 'One of the weirdest games I've ever watched!' Arsenal fan MK is bemused by his team's performance and tactics against Manchester United. Arsenal fan MK is bemused by his team's performance and tactics against Manchester United.",
+      "score_detail": {
+        "fresh": 0.9785581848884428,
+        "trust": 1,
+        "relevance": 0
+      },
+      "score": 0.887
+    },
+    {
+      "id": "https://bbc.co.uk/sport/football/articles/c65yylgk5jn7o?at_medium=RSS&at_campaign=rss",
+      "ts": 1797802214000,
+      "url": "https://bbc.co.uk/sport/football/articles/c65yylgk5jn7o?at_medium=RSS&at_campaign=rss",
+      "domain": "bbc.co.uk",
+      "trust": "bbc",
+      "tags": [],
+      "players": [],
+      "ja": "Arsenal eye winger Nusa as Arteta bids to boost attack",
+      "en": "Arsenal eye winger Nusa as Arteta bids to boost attack",
+      "text_for_match": "Arsenal eye winger Nusa as Arteta bids to boost attack Norway winger Antonio Nusa is on Arsenal's January wishlist as the Premier League leaders keep pushing for improvement. Norway winger Antonio Nusa is on Arsenal's January wishlist as the Premier League leaders keep pushing for improvement.",
+      "score_detail": {
+        "fresh": 0.976122327047666,
+        "trust": 1,
+        "relevance": 0
+      },
+      "score": 0.886
+    },
+    {
+      "id": "https://bbc.co.uk/sport/football/videos/cmp33dk1v03ro?at_medium=RSS&at_campaign=rss",
+      "ts": 1797801755000,
+      "url": "https://bbc.co.uk/sport/football/videos/cmp33dk1v03ro?at_medium=RSS&at_campaign=rss",
+      "domain": "bbc.co.uk",
+      "trust": "bbc",
+      "tags": [],
+      "players": [],
+      "ja": "Everton fan shares the one thing the club 'wants so much'",
+      "en": "Everton fan shares the one thing the club 'wants so much'",
+      "text_for_match": "Everton fan shares the one thing the club 'wants so much' Everton fan Sarah Halpin on Everton's loss against Nottingham Forest in the Premier League. Everton fan Sarah Halpin on Everton's loss against Nottingham Forest in the Premier League.",
+      "score_detail": {
+        "fresh": 0.9749249225467881,
+        "trust": 1,
+        "relevance": 0
+      },
+      "score": 0.885
+    },
+    {
+      "id": "https://bbc.co.uk/sport/football/articles/cj200r4ev26po?at_medium=RSS&at_campaign=rss",
+      "ts": 1797800679000,
+      "url": "https://bbc.co.uk/sport/football/articles/cj200r4ev26po?at_medium=RSS&at_campaign=rss",
+      "domain": "bbc.co.uk",
+      "trust": "bbc",
+      "tags": [],
+      "players": [],
+      "ja": "Man Utd hit rock bottom but Pochettino sure 'disaster' only temporary",
+      "en": "Man Utd hit rock bottom but Pochettino sure 'disaster' only temporary",
+      "text_for_match": "Man Utd hit rock bottom but Pochettino sure 'disaster' only temporary Head coach Mauricio Pochettino and skipper Bruno Fernandes are convinced Manchester United will not be relegated even though they will spend Christmas Day bottom of the top flight for the first time since 1936. Head coach Mauricio Pochettino and skipper Bruno Fernandes are convinced Manchester United will not be relegated even though they will spend Christmas Day bottom of the top flight for the first time since 1936.",
+      "score_detail": {
+        "fresh": 0.9721236895425488,
+        "trust": 1,
+        "relevance": 0
+      },
+      "score": 0.883
     },
     {
       "id": "https://bbc.co.uk/sport/football/videos/cm0rrw1znypwo?at_medium=RSS&at_campaign=rss",
@@ -168,29 +349,11 @@
       "en": "'It became a basketball game' - Arteta dissatisfied despite Arsenal win",
       "text_for_match": "'It became a basketball game' - Arteta dissatisfied despite Arsenal win Arsenal manager Mikel Arteta feels his side were \"too open\" and \"missed huge chances\" in their 3-2 win over Manchester United, which restores Arsenal's six-point lead at the top of the Premier League. Arsenal manager Mikel Arteta feels his side were \"too open\" and \"missed huge chances\" in their 3-2 win over Manchester United, which restores Arsenal's six-point lead at the top of the Premier League.\n\n\n",
       "score_detail": {
-        "fresh": 0.9993343323804095,
+        "fresh": 0.9697998003765114,
         "trust": 1,
         "relevance": 0
       },
-      "score": 0.9
-    },
-    {
-      "id": "https://bbc.co.uk/sport/football/articles/cm366new5y0jo?at_medium=RSS&at_campaign=rss",
-      "ts": 1797799596000,
-      "url": "https://bbc.co.uk/sport/football/articles/cm366new5y0jo?at_medium=RSS&at_campaign=rss",
-      "domain": "bbc.co.uk",
-      "trust": "bbc",
-      "tags": [],
-      "players": [],
-      "ja": "Bayern confident of Ngumoha deal - Monday's gossip",
-      "en": "Bayern confident of Ngumoha deal - Monday's gossip",
-      "text_for_match": "Bayern confident of Ngumoha deal - Monday's gossip Bayern Munich believe they can convince Rio Ngumoha to leave Liverpool, Juventus want a permanent Nick Woltemade deal, Atletico Madrid are eyeing Amad Diallo, plus more. Bayern Munich believe they can convince Rio Ngumoha to leave Liverpool, Juventus want a permanent Nick Woltemade deal, Atletico Madrid are eyeing Amad Diallo, plus more.",
-      "score_detail": {
-        "fresh": 0.9988320476729851,
-        "trust": 1,
-        "relevance": 0
-      },
-      "score": 0.899
+      "score": 0.882
     },
     {
       "id": "https://bbc.co.uk/sport/football/videos/c6744jql9z4eo?at_medium=RSS&at_campaign=rss",
@@ -204,11 +367,11 @@
       "en": "'The team is alive' - Pochettino on Arsenal defeat",
       "text_for_match": "'The team is alive' - Pochettino on Arsenal defeat Manchester United manager Mauricio Pochettino says there were \"a lot of positives\" and believes \"the team is alive\" despite their 3-2 defeat to Arsenal leaving them bottom of the Premier League at Christmas. Manchester United manager Mauricio Pochettino says there were \"a lot of positives\" and believes \"the team is alive\" despite their 3-2 defeat to Arsenal leaving them bottom of the Premier League at Christmas.\n\n\n",
       "score_detail": {
-        "fresh": 0.9978789358469622,
+        "fresh": 0.9683874169309794,
         "trust": 1,
         "relevance": 0
       },
-      "score": 0.899
+      "score": 0.881
     },
     {
       "id": "https://bbc.co.uk/sport/football/videos/cqn7088ev33eo?at_medium=RSS&at_campaign=rss",
@@ -222,29 +385,11 @@
       "en": "Forest withstand nervy finish to earn win over Everton",
       "text_for_match": "Forest withstand nervy finish to earn win over Everton Liam Delap gets on the scoresheet as Nottingham Forest hang on to claim a deserved 2-1 win over Everton at the City Ground to move five points clear of the Premier League relegation zone. Liam Delap gets on the scoresheet as Nottingham Forest hang on to claim a deserved 2-1 win over Everton at the City Ground to move five points clear of the Premier League relegation zone.",
       "score_detail": {
-        "fresh": 0.996199191899745,
+        "fresh": 0.9667573164811983,
         "trust": 1,
         "relevance": 0
       },
-      "score": 0.898
-    },
-    {
-      "id": "https://bbc.co.uk/sport/football/articles/cx8dvz2yeprdo?at_medium=RSS&at_campaign=rss",
-      "ts": 1797797897000,
-      "url": "https://bbc.co.uk/sport/football/articles/cx8dvz2yeprdo?at_medium=RSS&at_campaign=rss",
-      "domain": "bbc.co.uk",
-      "trust": "bbc",
-      "tags": [],
-      "players": [],
-      "ja": "Ipswich sack manager O'Neil after just six months",
-      "en": "Ipswich sack manager O'Neil after just six months",
-      "text_for_match": "Ipswich sack manager O'Neil after just six months Ipswich Town sack head coach Gary O'Neil after just six months in charge with the club sitting second bottom in the Premier League. Ipswich Town sack head coach Gary O'Neil after just six months in charge with the club sitting second bottom in the Premier League.",
-      "score_detail": {
-        "fresh": 0.9943042178958529,
-        "trust": 1,
-        "relevance": 0
-      },
-      "score": 0.897
+      "score": 0.88
     },
     {
       "id": "https://bbc.co.uk/sport/football/videos/ckd773vzpd2yo?at_medium=RSS&at_campaign=rss",
@@ -258,11 +403,11 @@
       "en": "Palace earn draw at Liverpool but drop into relegation play-off spot",
       "text_for_match": "Palace earn draw at Liverpool but drop into relegation play-off spot Crystal Palace come from behind to earn a point in an entertaining 1-1 draw away to Liverpool, but drop into the Women's Super League relegation play-off zone. Crystal Palace come from behind to earn a point in an entertaining 1-1 draw away to Liverpool, but drop into the Women's Super League relegation play-off zone.",
       "score_detail": {
-        "fresh": 0.9922270936378704,
+        "fresh": 0.9629026104267531,
         "trust": 1,
         "relevance": 0
       },
-      "score": 0.895
+      "score": 0.878
     },
     {
       "id": "https://bbc.co.uk/sport/football/videos/c9rkkm27rn2po?at_medium=RSS&at_campaign=rss",
@@ -276,11 +421,11 @@
       "en": "Brighton dismantle Ipswich to bring O'Neil's reign to an end",
       "text_for_match": "Brighton dismantle Ipswich to bring O'Neil's reign to an end A Diego Gomez double powers Brighton to a 4-0 win which leaves Fabian Hurzeler's side sitting third in the Premier League table at Christmas, while a tenth game without a win ends Gary O'Neil's time in charge at Ipswich Town. A Diego Gomez double powers Brighton to a 4-0 win which leaves Fabian Hurzeler's side sitting third in the Premier League table at Christmas, while a tenth game without a win ends Gary O'Neil's time in charge at Ipswich Town.",
       "score_detail": {
-        "fresh": 0.9917787715696631,
+        "fresh": 0.9624675381609816,
         "trust": 1,
         "relevance": 0
       },
-      "score": 0.895
+      "score": 0.877
     },
     {
       "id": "https://bbc.co.uk/sport/football/articles/cqgll2e1p9wpo?at_medium=RSS&at_campaign=rss",
@@ -294,11 +439,11 @@
       "en": "Burnley 3-3 Stoke City: the fans' verdict",
       "text_for_match": "Burnley 3-3 Stoke City: the fans' verdict Burnley and Stoke City fans give their views on Saturday's 3-3 draw at Turf Moor. Burnley and Stoke City fans give their views on Saturday's 3-3 draw at Turf Moor.",
       "score_detail": {
-        "fresh": 0.9898180887126532,
+        "fresh": 0.9605648017276196,
         "trust": 1,
         "relevance": 0
       },
-      "score": 0.894
+      "score": 0.876
     },
     {
       "id": "https://bbc.co.uk/sport/football/articles/crjee27vxqy7o?at_medium=RSS&at_campaign=rss",
@@ -312,11 +457,11 @@
       "en": "Birmingham City 0-2 West Ham United: the fans' verdict",
       "text_for_match": "Birmingham City 0-2 West Ham United: the fans' verdict Birmingham City and West Ham fans give their views on the Hammers' 2-0 Championship win at St Andrew's. Birmingham City and West Ham fans give their views on the Hammers' 2-0 Championship win at St Andrew's.",
       "score_detail": {
-        "fresh": 0.9861456569036277,
+        "fresh": 0.9570009057221598,
         "trust": 1,
         "relevance": 0
       },
-      "score": 0.892
+      "score": 0.874
     },
     {
       "id": "https://bbc.co.uk/sport/football/articles/c6jrrd7gr1d2o?at_medium=RSS&at_campaign=rss",
@@ -330,11 +475,11 @@
       "en": "Man Utd bottom of the table at Christmas - what does history tell us?",
       "text_for_match": "Man Utd bottom of the table at Christmas - what does history tell us? Manchester United are bottom of the Premier League at Christmas - but what does history tell us about the significance of the festive table? Manchester United are bottom of the Premier League at Christmas - but what does history tell us about the significance of the festive table?",
       "score_detail": {
-        "fresh": 0.9809274461276142,
+        "fresh": 0.9519369150186221,
         "trust": 1,
         "relevance": 0
       },
-      "score": 0.889
+      "score": 0.871
     },
     {
       "id": "https://bbc.co.uk/sport/football/articles/c62eedw4x7r8o?at_medium=RSS&at_campaign=rss",
@@ -348,11 +493,11 @@
       "en": "Top at Christmas - are McInnes' Rangers finally the real deal?",
       "text_for_match": "Top at Christmas - are McInnes' Rangers finally the real deal? Rangers dismantled Hearts at Ibrox for a 17th win in 19 games - are they the team to beat in the Scottish Premiership title race? Rangers dismantled Hearts at Ibrox for a 17th win in 19 games - are they the team to beat in the Scottish Premiership title race?",
       "score_detail": {
-        "fresh": 0.9792369562560828,
+        "fresh": 0.95029638623178,
         "trust": 1,
         "relevance": 0
       },
-      "score": 0.888
+      "score": 0.87
     },
     {
       "id": "https://bbc.co.uk/sport/football/articles/c65yylxwvyl5o?at_medium=RSS&at_campaign=rss",
@@ -366,11 +511,11 @@
       "en": "Guimaraes shines but off day for Mount - Arsenal v Man Utd player ratings",
       "text_for_match": "Guimaraes shines but off day for Mount - Arsenal v Man Utd player ratings How Arsenal and Manchester United's players rated in their Premier League match - and how you rated them. How Arsenal and Manchester United's players rated in their Premier League match - and how you rated them.",
       "score_detail": {
-        "fresh": 0.976997951338001,
+        "fresh": 0.9481235533246732,
         "trust": 1,
         "relevance": 0
       },
-      "score": 0.886
+      "score": 0.869
     },
     {
       "id": "https://bbc.co.uk/sport/football/videos/cxj008z158z6o?at_medium=RSS&at_campaign=rss",
@@ -384,11 +529,11 @@
       "en": "Ndoye is a game-changer for Forest fan",
       "text_for_match": "Ndoye is a game-changer for Forest fan Nottingham Forest: Fan Ellie Molloson believes Glasner made the perfect choices against Everton Nottingham Forest: Fan Ellie Molloson believes Glasner made the perfect choices against Everton",
       "score_detail": {
-        "fresh": 0.9751629715691786,
+        "fresh": 0.9463428049246259,
         "trust": 1,
         "relevance": 0
       },
-      "score": 0.885
+      "score": 0.868
     },
     {
       "id": "https://bbc.co.uk/sport/football/articles/cm7003e48ed6o?at_medium=RSS&at_campaign=rss",
@@ -402,11 +547,11 @@
       "en": "Spurs make WSL strides as Man Utd seek forward power",
       "text_for_match": "Spurs make WSL strides as Man Utd seek forward power Tottenham have taken big strides as they close in the Women's Super League's top three - and Manchester United are determined to match them, despite defeat when they met on Sunday. Tottenham have taken big strides as they close in the Women's Super League's top three - and Manchester United are determined to match them, despite defeat when they met on Sunday.",
       "score_detail": {
-        "fresh": 0.9744956133971072,
+        "fresh": 0.945695169992968,
         "trust": 1,
         "relevance": 0
       },
-      "score": 0.885
+      "score": 0.867
     },
     {
       "id": "https://bbc.co.uk/sport/football/articles/c60rrwznr0wzo?at_medium=RSS&at_campaign=rss",
@@ -420,11 +565,11 @@
       "en": "Teenager Van den Berg gives Celtic glimpse of life without McGregor",
       "text_for_match": "Teenager Van den Berg gives Celtic glimpse of life without McGregor Celtic were without captain Callum McGregor on Sunday, but teenager Joel van der Berg made sure his absent was not noticeable. Celtic were without captain Callum McGregor on Sunday, but teenager Joel van der Berg made sure his absent was not noticeable.",
       "score_detail": {
-        "fresh": 0.9737505893021404,
+        "fresh": 0.9449721644930436,
         "trust": 1,
         "relevance": 0
       },
-      "score": 0.884
+      "score": 0.867
     },
     {
       "id": "https://bbc.co.uk/sport/football/videos/ckj00827ge0do?at_medium=RSS&at_campaign=rss",
@@ -438,11 +583,11 @@
       "en": "Man City put five past Everton to keep pressure on leaders Chelsea",
       "text_for_match": "Man City put five past Everton to keep pressure on leaders Chelsea Manchester City produce a statement 5-1 win over Everton in the WSL, to close the gap on league leaders Chelsea to four points. Manchester City produce a statement 5-1 win over Everton in the WSL, to close the gap on league leaders Chelsea to four points.\n\n\n",
       "score_detail": {
-        "fresh": 0.9734173364763005,
+        "fresh": 0.944648760689629,
         "trust": 1,
         "relevance": 0
       },
-      "score": 0.884
+      "score": 0.867
     },
     {
       "id": "https://bbc.co.uk/sport/football/videos/cwe99z2rzyl0o?at_medium=RSS&at_campaign=rss",
@@ -456,11 +601,11 @@
       "en": "'I wanted him to stop falling down' - Moyes on exchange with Barry",
       "text_for_match": "'I wanted him to stop falling down' - Moyes on exchange with Barry Everton manager David Moyes addresses an exchange seen between him and striker Thierno Barry during their 2-1 loss to Nottinhgam Forest. Everton manager David Moyes addresses an exchange seen between him and striker Thierno Barry during their 2-1 loss to Nottinhgam Forest.\n\n\n",
       "score_detail": {
-        "fresh": 0.9732039063225699,
+        "fresh": 0.944441638294475,
         "trust": 1,
         "relevance": 0
       },
-      "score": 0.884
+      "score": 0.867
     },
     {
       "id": "https://bbc.co.uk/sport/football/videos/ckx22e43vdl7o?at_medium=RSS&at_campaign=rss",
@@ -474,11 +619,11 @@
       "en": "Arsenal sweep past Charlton for third win in a row under Clarke-Reed",
       "text_for_match": "Arsenal sweep past Charlton for third win in a row under Clarke-Reed Arsenal make it three wins from three under interim boss Melissa Clarke-Reed, defeating Charlton 3-0 in their final Women's Super League match before the winter break. Arsenal make it three wins from three under interim boss Melissa Clarke-Reed, defeating Charlton 3-0 in their final Women's Super League match before the winter break.",
       "score_detail": {
-        "fresh": 0.9722362497557699,
+        "fresh": 0.9435025800484922,
         "trust": 1,
         "relevance": 0
       },
-      "score": 0.883
+      "score": 0.866
     },
     {
       "id": "https://bbc.co.uk/sport/football/videos/c8lyyw562kn1o?at_medium=RSS&at_campaign=rss",
@@ -492,11 +637,11 @@
       "en": "'Proud that we kept believing' - Le Bris on late Palace draw",
       "text_for_match": "'Proud that we kept believing' - Le Bris on late Palace draw Sunderland manager Regis Le Bris praises his side's ability to \"keep believing\" as they come from two goals down to earn a late point against fellow Premier League relegation rivals Crystal Palace, thanks to Kevin Danso's 95th-minute equaliser. Sunderland manager Regis Le Bris praises his side's ability to \"keep believing\" as they come from two goals down to earn a late point against fellow Premier League relegation rivals Crystal Palace, thanks to Kevin Danso's 95th-minute equaliser. ",
       "score_detail": {
-        "fresh": 0.970957923503566,
+        "fresh": 0.9422620337127625,
         "trust": 1,
         "relevance": 0
       },
-      "score": 0.883
+      "score": 0.865
     },
     {
       "id": "https://bbc.co.uk/sport/football/videos/c8n55r7l0lr2o?at_medium=RSS&at_campaign=rss",
@@ -510,11 +655,11 @@
       "en": "Moyes addresses exchange with Barry in Forest defeat",
       "text_for_match": "Moyes addresses exchange with Barry in Forest defeat Everton manager David Moyes reflects after his side were beaten 2-1 by Nottingham Forest. Everton manager David Moyes reflects after his side were beaten 2-1 by Nottingham Forest.",
       "score_detail": {
-        "fresh": 0.9656625424737189,
+        "fresh": 0.9371231534609145,
         "trust": 1,
         "relevance": 0
       },
-      "score": 0.879
+      "score": 0.862
     },
     {
       "id": "https://bbc.co.uk/sport/football/videos/cw144znrgp8lo?at_medium=RSS&at_campaign=rss",
@@ -528,11 +673,11 @@
       "en": "Glasner post-match interview - Nottingham Forest v Everton",
       "text_for_match": "Glasner post-match interview - Nottingham Forest v Everton Nottingham Forest head coach Oliver Glasner reflects on his side's 2-1 win over Everton. Nottingham Forest head coach Oliver Glasner reflects on his side's 2-1 win over Everton.",
       "score_detail": {
-        "fresh": 0.9641169503899768,
+        "fresh": 0.9356232401228965,
         "trust": 1,
         "relevance": 0
       },
-      "score": 0.878
+      "score": 0.861
     },
     {
       "id": "https://bbc.co.uk/sport/football/videos/c9kgg1r2egxzo?at_medium=RSS&at_campaign=rss",
@@ -546,11 +691,11 @@
       "en": "'That's not my concern' - O'Neil on Ipswich future",
       "text_for_match": "'That's not my concern' - O'Neil on Ipswich future Ipswich Town manager Gary O'Neil says his focus is \"fully on getting the next win\" despite pressure over his future at the club as his side fell to a 4-0 defeat against Brighton in the Premier League. Ipswich Town manager Gary O'Neil says his focus is \"fully on getting the next win\" despite pressure over his future at the club as his side fell to a 4-0 defeat against Brighton in the Premier League.",
       "score_detail": {
-        "fresh": 0.961171972313984,
+        "fresh": 0.9327652985335109,
         "trust": 1,
         "relevance": 0
       },
-      "score": 0.877
+      "score": 0.86
     },
     {
       "id": "https://bbc.co.uk/sport/football/videos/c39wwj5nnzp8o?at_medium=RSS&at_campaign=rss",
@@ -564,11 +709,11 @@
       "en": "'Patience and discipline' key to win - Hurzeler",
       "text_for_match": "'Patience and discipline' key to win - Hurzeler Brighton head coach Fabian Hurzeler says his side's patience and discipline were key in a comprehensive 4-0 win over Ipswich Town. Brighton head coach Fabian Hurzeler says his side's patience and discipline were key in a comprehensive 4-0 win over Ipswich Town.",
       "score_detail": {
-        "fresh": 0.958302617099855,
+        "fresh": 0.9299807448324053,
         "trust": 1,
         "relevance": 0
       },
-      "score": 0.875
+      "score": 0.858
     },
     {
       "id": "https://bbc.co.uk/sport/football/articles/cwzr5r0zngn6o?at_medium=RSS&at_campaign=rss",
@@ -582,11 +727,11 @@
       "en": "'Disappointing and embarrassing' - what now for Bristol City?",
       "text_for_match": "'Disappointing and embarrassing' - what now for Bristol City? Defeat to Cardiff City has sent managerless Bristol City into the Championship bottom three for the first time since March 2017 with uncertainty on the pitch and in the dugout plus significant disquiet in the stands. Defeat to Cardiff City has sent managerless Bristol City into the Championship bottom three for the first time since March 2017 with uncertainty on the pitch and in the dugout plus significant disquiet in the stands.",
       "score_detail": {
-        "fresh": 0.9408728875000943,
+        "fresh": 0.9130661370392349,
         "trust": 1,
         "relevance": 0
       },
-      "score": 0.865
+      "score": 0.848
     },
     {
       "id": "https://bbc.co.uk/sport/football/articles/c98r7r2m84n4o?at_medium=RSS&at_campaign=rss",
@@ -602,11 +747,11 @@
       "en": "Spurs crying out for a goalscorer - and a penalty",
       "text_for_match": "Spurs crying out for a goalscorer - and a penalty Tottenham Hotspur desperately need a goalscorer, with Dominic Solanke missing a sitter in the defeat at Liverpool and penalties proving elusive. Tottenham Hotspur desperately need a goalscorer, with Dominic Solanke missing a sitter in the defeat at Liverpool and penalties proving elusive. ",
       "score_detail": {
-        "fresh": 0.817431926876935,
+        "fresh": 0.7932733759064629,
         "trust": 1,
         "relevance": 0.6666666666666666
       },
-      "score": 0.857
+      "score": 0.843
     },
     {
       "id": "https://bbc.co.uk/sport/football/articles/cqj335mn6mp6o?at_medium=RSS&at_campaign=rss",
@@ -620,11 +765,11 @@
       "en": "'He loved Wales' - Logan recalls Yorath's Welsh pride",
       "text_for_match": "'He loved Wales' - Logan recalls Yorath's Welsh pride Presenter Gabby Logan recalls the immense pride her late father, football legend Terry Yorath, had for his country. Presenter Gabby Logan recalls the immense pride her late father, football legend Terry Yorath, had for his country.",
       "score_detail": {
-        "fresh": 0.9222717814964942,
+        "fresh": 0.8950147719409259,
         "trust": 1,
         "relevance": 0
       },
-      "score": 0.853
+      "score": 0.837
     },
     {
       "id": "https://bbc.co.uk/sport/football/articles/cw8dvd0yj970o?at_medium=RSS&at_campaign=rss",
@@ -638,11 +783,11 @@
       "en": "Cleverley leaves Plymouth to take over at Rosenborg",
       "text_for_match": "Cleverley leaves Plymouth to take over at Rosenborg Tom Cleverley leaves his role as head coach at League One side Plymouth Argyle to take over Norwegian club Rosenborg. Tom Cleverley leaves his role as head coach at League One side Plymouth Argyle to take over Norwegian club Rosenborg.",
       "score_detail": {
-        "fresh": 0.9095429731449736,
+        "fresh": 0.8826621534044133,
         "trust": 1,
         "relevance": 0
       },
-      "score": 0.846
+      "score": 0.83
     },
     {
       "id": "https://bbc.co.uk/sport/football/videos/cw7v2vjddpv5o?at_medium=RSS&at_campaign=rss",
@@ -659,11 +804,11 @@
       "en": "Barnes scores twice as Newcastle come back to thrash Brentford",
       "text_for_match": "Barnes scores twice as Newcastle come back to thrash Brentford Harvey Barnes scores twice as Newcastle United come from behind to beat 10-man Brentford 4-1 at the Gtech Community Stadium in the Premier League. Harvey Barnes scores twice as Newcastle United come from behind to beat 10-man Brentford 4-1 at the Gtech Community Stadium in the Premier League.\n\n\n",
       "score_detail": {
-        "fresh": 0.7869396026161957,
+        "fresh": 0.7636822280564317,
         "trust": 1,
         "relevance": 0.6666666666666666
       },
-      "score": 0.839
+      "score": 0.825
     },
     {
       "id": "https://bbc.co.uk/sport/football/articles/c9772703k6pgo?at_medium=RSS&at_campaign=rss",
@@ -677,11 +822,11 @@
       "en": "'Celtic would want to recoup fee to sell Hassan' - gossip",
       "text_for_match": "'Celtic would want to recoup fee to sell Hassan' - gossip Celtic will reportedly only sell Haissem Hassan if they recoup his transfer fee, while Ryan Gauld reveals his illness before captaining Vancouver Whitecaps to cup glory. Celtic will reportedly only sell Haissem Hassan if they recoup his transfer fee, while Ryan Gauld reveals his illness before captaining Vancouver Whitecaps to cup glory.",
       "score_detail": {
-        "fresh": 0.8807953948314278,
+        "fresh": 0.8547641869216885,
         "trust": 1,
         "relevance": 0
       },
-      "score": 0.828
+      "score": 0.813
     },
     {
       "id": "https://bbc.co.uk/news/articles/ckr5gj5l9v83o?at_medium=RSS&at_campaign=rss",
@@ -695,11 +840,11 @@
       "en": "How football memorabilia became one man's life",
       "text_for_match": "How football memorabilia became one man's life Paul Hill wants his shop to become a space where men can talk about mental health. Paul Hill wants his shop to become a space where men can talk about mental health. ",
       "score_detail": {
-        "fresh": 0.8781706819405444,
+        "fresh": 0.852217045334387,
         "trust": 1,
         "relevance": 0
       },
-      "score": 0.827
+      "score": 0.811
     },
     {
       "id": "https://bbc.co.uk/sport/football/videos/cm4gngv3dw14o?at_medium=RSS&at_campaign=rss",
@@ -715,29 +860,11 @@
       "en": "'He is absolutely flying' - Dion on 'incredible' Calvert-Lewin",
       "text_for_match": "'He is absolutely flying' - Dion on 'incredible' Calvert-Lewin Match of the Day pundit Dion Dublin believes Dominic Calvert-Lewin is reaching the prime of his career, after the English striker scored twice in Leeds United's 3-0 win over Fulham in the Premier League. Match of the Day pundit Dion Dublin believes Dominic Calvert-Lewin is reaching the prime of his career, after the English striker scored twice in Leeds United's 3-0 win over Fulham in the Premier League.",
       "score_detail": {
-        "fresh": 0.8204892291172392,
+        "fresh": 0.7962403220087498,
         "trust": 1,
         "relevance": 0.3333333333333333
       },
-      "score": 0.826
-    },
-    {
-      "id": "https://bbc.co.uk/sport/football/articles/c9y7rr8e7dn2o?at_medium=RSS&at_campaign=rss",
-      "ts": 1797750176000,
-      "url": "https://bbc.co.uk/sport/football/articles/c9y7rr8e7dn2o?at_medium=RSS&at_campaign=rss",
-      "domain": "bbc.co.uk",
-      "trust": "bbc",
-      "tags": [],
-      "players": [],
-      "ja": "Who am I? Plus today's other quizzes",
-      "en": "Who am I? Plus today's other quizzes",
-      "text_for_match": "Who am I? Plus today's other quizzes Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser. Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-      "score_detail": {
-        "fresh": 0.8751792486553214,
-        "trust": 1,
-        "relevance": 0
-      },
-      "score": 0.825
+      "score": 0.811
     },
     {
       "id": "https://bbc.co.uk/sport/football/videos/c6vg2gynvjvzo?at_medium=RSS&at_campaign=rss",
@@ -753,11 +880,29 @@
       "en": "Calvert-Lewin hitting his peak and getting better - Dublin",
       "text_for_match": "Calvert-Lewin hitting his peak and getting better - Dublin Match of the Day pundit Dion Dublin believes Dominic Calvert-Lewin is reaching the prime of his career, after the English striker scored twice in Leeds United's 3-0 win over Fulham in the Premier League. Match of the Day pundit Dion Dublin believes Dominic Calvert-Lewin is reaching the prime of his career, after the English striker scored twice in Leeds United's 3-0 win over Fulham in the Premier League.",
       "score_detail": {
-        "fresh": 0.819802752194451,
+        "fresh": 0.7955741333658586,
         "trust": 1,
         "relevance": 0.3333333333333333
       },
-      "score": 0.825
+      "score": 0.811
+    },
+    {
+      "id": "https://bbc.co.uk/sport/football/articles/c9y7rr8e7dn2o?at_medium=RSS&at_campaign=rss",
+      "ts": 1797750176000,
+      "url": "https://bbc.co.uk/sport/football/articles/c9y7rr8e7dn2o?at_medium=RSS&at_campaign=rss",
+      "domain": "bbc.co.uk",
+      "trust": "bbc",
+      "tags": [],
+      "players": [],
+      "ja": "Who am I? Plus today's other quizzes",
+      "en": "Who am I? Plus today's other quizzes",
+      "text_for_match": "Who am I? Plus today's other quizzes Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser. Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+      "score_detail": {
+        "fresh": 0.849314021482561,
+        "trust": 1,
+        "relevance": 0
+      },
+      "score": 0.81
     },
     {
       "id": "https://bbc.co.uk/sport/football/videos/cq3dgd7x4epno?at_medium=RSS&at_campaign=rss",
@@ -773,11 +918,11 @@
       "en": "'He's forcing it' - What went wrong with Donnarumma blunder?",
       "text_for_match": "'He's forcing it' - What went wrong with Donnarumma blunder? Match of the Day pundits Dion Dublin and Joe Hart look at what led to the Manchester City goalkeeper Gianluigi Donnarumma gifting Hull City a goal in his side's 2-1 win in the Premier League. Match of the Day pundits Dion Dublin and Joe Hart look at what led to the Manchester City goalkeeper Gianluigi Donnarumma gifting Hull City a goal in his side's 2-1 win in the Premier League.",
       "score_detail": {
-        "fresh": 0.8179939114957926,
+        "fresh": 0.7938187515165297,
         "trust": 1,
         "relevance": 0.3333333333333333
       },
-      "score": 0.824
+      "score": 0.81
     },
     {
       "id": "https://bbc.co.uk/sport/football/articles/c60md3zxl27do?at_medium=RSS&at_campaign=rss",
@@ -791,11 +936,11 @@
       "en": "Man Utd's January signings need 'mentality for a relegation battle'",
       "text_for_match": "Man Utd's January signings need 'mentality for a relegation battle' Tony Pulis explains what Manchester United boss Mauricio Pochettino needs from any January signings, and why a tweak in playing style is necessary too. Tony Pulis explains what Manchester United boss Mauricio Pochettino needs from any January signings, and why a tweak in playing style is necessary too.",
       "score_detail": {
-        "fresh": 0.8716267513393711,
+        "fresh": 0.8458665154015478,
         "trust": 1,
         "relevance": 0
       },
-      "score": 0.823
+      "score": 0.808
     },
     {
       "id": "https://bbc.co.uk/sport/football/articles/cr5y1yz7g0k3o?at_medium=RSS&at_campaign=rss",
@@ -811,11 +956,11 @@
       "en": "Two-goal Gakpo offers Liverpool timely reminder of quality",
       "text_for_match": "Two-goal Gakpo offers Liverpool timely reminder of quality Liverpool's win over Tottenham showed that Cody Gakpo is still a valuable asset for Andoni Iraola's side. Liverpool's win over Tottenham showed that Cody Gakpo is still a valuable asset for Andoni Iraola's side.",
       "score_detail": {
-        "fresh": 0.8019357807433958,
+        "fresh": 0.7782352060568244,
         "trust": 1,
         "relevance": 0.3333333333333333
       },
-      "score": 0.814
+      "score": 0.8
     },
     {
       "id": "https://bbc.co.uk/sport/football/videos/cmy8611vnp78o?at_medium=RSS&at_campaign=rss",
@@ -831,11 +976,11 @@
       "en": "Coventry earn late point to extend Bournemouth's winless run",
       "text_for_match": "Coventry earn late point to extend Bournemouth's winless run Substitute Tatsuhiro Sakamoto's 89th-minute equaliser earns Coventry City a 1-1 away draw at Bournemouth, as Marco Rose's side go six games without a win in all competitions. Substitute Tatsuhiro Sakamoto's 89th-minute equaliser earns Coventry City a 1-1 away draw at Bournemouth, as Marco Rose's side go six games without a win in all competitions.",
       "score_detail": {
-        "fresh": 0.7869522292213545,
+        "fresh": 0.7636944814923097,
         "trust": 1,
         "relevance": 0.3333333333333333
       },
-      "score": 0.806
+      "score": 0.792
     },
     {
       "id": "https://bbc.co.uk/sport/football/videos/cmq5v990lle9o?at_medium=RSS&at_campaign=rss",
@@ -851,11 +996,11 @@
       "en": "Calvert-Lewin at the double as Leeds see off 10-man Fulham",
       "text_for_match": "Calvert-Lewin at the double as Leeds see off 10-man Fulham Dominic Calvert-Lewin scores twice as Leeds United beat 10-man Fulham 3-0 at Elland Road, to move up to fifth in the Premier League table. Dominic Calvert-Lewin scores twice as Leeds United beat 10-man Fulham 3-0 at Elland Road, to move up to fifth in the Premier League table.",
       "score_detail": {
-        "fresh": 0.7869332893895891,
+        "fresh": 0.7636761014122201,
         "trust": 1,
         "relevance": 0.3333333333333333
       },
-      "score": 0.805
+      "score": 0.792
     },
     {
       "id": "https://bbc.co.uk/sport/football/videos/ck868ee7wx5no?at_medium=RSS&at_campaign=rss",
@@ -871,11 +1016,11 @@
       "en": "Haaland scores twice as Man City beat Hull to keep pressure on Arsenal",
       "text_for_match": "Haaland scores twice as Man City beat Hull to keep pressure on Arsenal Erling Haaland scores either side of half-time to give Manchester City just their second win in the Premier League in two months, with a 2-1 victory over Hull City at the Etihad to move to within three points of champions Arsenal at the top of the table. Erling Haaland scores either side of half-time to give Manchester City just their second win in the Premier League in two months, with a 2-1 victory over Hull City at the Etihad to move to within three points of champions Arsenal at the top of the table. ",
       "score_detail": {
-        "fresh": 0.7869059326595523,
+        "fresh": 0.7636495531885987,
         "trust": 1,
         "relevance": 0.3333333333333333
       },
-      "score": 0.805
+      "score": 0.792
     },
     {
       "id": "https://bbc.co.uk/sport/football/videos/c9ly4yp3d81zo?at_medium=RSS&at_campaign=rss",
@@ -891,11 +1036,11 @@
       "en": "Man City fan says club needs to cut out little mistakes",
       "text_for_match": "Man City fan says club needs to cut out little mistakes Manchester City fan Steven McInerney speaks about the club's victory against Hull, the mistakes that they need to cut out and Haaland's heroics. Manchester City fan Steven McInerney speaks about the club's victory against Hull, the mistakes that they need to cut out and Haaland's heroics.",
       "score_detail": {
-        "fresh": 0.7748177906904113,
+        "fresh": 0.7519186666486841,
         "trust": 1,
         "relevance": 0.3333333333333333
       },
-      "score": 0.798
+      "score": 0.784
     },
     {
       "id": "https://bbc.co.uk/sport/football/videos/cqr7g7dpvp88o?at_medium=RSS&at_campaign=rss",
@@ -909,11 +1054,11 @@
       "en": "How Brentford's substitute keeper was caught in 'perfect storm'",
       "text_for_match": "How Brentford's substitute keeper was caught in 'perfect storm' Match of the Day pundit Joe Hart explains why Hakon Valdimarsson struggled to save Harvey Barnes' freekick, having just come on after Caoimhin Kelleher's sending off in Brentford's defeat to Newcastle United. Match of the Day pundit Joe Hart explains why Hakon Valdimarsson struggled to save Harvey Barnes' freekick, having just come on after Caoimhin Kelleher's sending off in Brentford's defeat to Newcastle United.",
       "score_detail": {
-        "fresh": 0.8222837971003318,
+        "fresh": 0.7979818529612788,
         "trust": 1,
         "relevance": 0
       },
-      "score": 0.793
+      "score": 0.779
     },
     {
       "id": "https://bbc.co.uk/sport/football/videos/c68j4jn3m7jjo?at_medium=RSS&at_campaign=rss",
@@ -927,11 +1072,11 @@
       "en": "Spurs should have been given a penalty in Liverpool defeat - Hart",
       "text_for_match": "Spurs should have been given a penalty in Liverpool defeat - Hart Match of the Day pundits Joe Hart and Dion Dublin believe Bradley Barcola's slight contact on Destiny Udogie was enough to warrant a penalty, due to the speed at which the Tottenham defender was moving when he was brought down during his side's 2-1 defeat to Liverpool in the Premier League. Match of the Day pundits Joe Hart and Dion Dublin believe Bradley Barcola's slight contact on Destiny Udogie was enough to warrant a penalty, due to the speed at which the Tottenham defender was moving when he was brought down during his side's 2-1 defeat to Liverpool in the Premier League.",
       "score_detail": {
-        "fresh": 0.818022348997252,
+        "fresh": 0.7938463485702333,
         "trust": 1,
         "relevance": 0
       },
-      "score": 0.791
+      "score": 0.776
     },
     {
       "id": "https://bbc.co.uk/sport/football/articles/ckq6e6jmd102o?at_medium=RSS&at_campaign=rss",
@@ -945,11 +1090,11 @@
       "en": "Donnarumma slips up again to leave questions over Man City keeper",
       "text_for_match": "Donnarumma slips up again to leave questions over Man City keeper Gianluigi Donnarumma's latest howler for Manchester City was met with sheer disbelief at Etihad Stadium on Saturday. Gianluigi Donnarumma's latest howler for Manchester City was met with sheer disbelief at Etihad Stadium on Saturday.",
       "score_detail": {
-        "fresh": 0.8179698497667149,
+        "fresh": 0.7937954009127326,
         "trust": 1,
         "relevance": 0
       },
-      "score": 0.791
+      "score": 0.776
     },
     {
       "id": "https://bbc.co.uk/sport/football/videos/crwy4yzp51l7o?at_medium=RSS&at_campaign=rss",
@@ -963,11 +1108,11 @@
       "en": "Could Valdimarsson have saved Barnes' free-kick?",
       "text_for_match": "Could Valdimarsson have saved Barnes' free-kick? Match of the Day pundit Joe Hart explains why Hakon Valdimarsson struggled to save Harvey Barnes' freekick, having just come on after Caoimhin Kelleher's sending off in Brentford's defeat to Newcastle United. Match of the Day pundit Joe Hart explains why Hakon Valdimarsson struggled to save Harvey Barnes' freekick, having just come on after Caoimhin Kelleher's sending off in Brentford's defeat to Newcastle United.",
       "score_detail": {
-        "fresh": 0.8179632875998066,
+        "fresh": 0.7937890326854522,
         "trust": 1,
         "relevance": 0
       },
-      "score": 0.791
+      "score": 0.776
     },
     {
       "id": "https://bbc.co.uk/sport/football/videos/cwj0506z0l0ro?at_medium=RSS&at_campaign=rss",
@@ -981,29 +1126,11 @@
       "en": "'There's enough in it for me' - Hart on Spurs' penalty shout",
       "text_for_match": "'There's enough in it for me' - Hart on Spurs' penalty shout Match of the Day pundits Joe Hart and Dion Dublin believe Bradley Barcola's slight contact on Destiny Udogie was enough to warrant a penalty for Tottenham during his side's 2-1 defeat to Liverpool in the Premier League. Match of the Day pundits Joe Hart and Dion Dublin believe Bradley Barcola's slight contact on Destiny Udogie was enough to warrant a penalty for Tottenham during his side's 2-1 defeat to Liverpool in the Premier League.",
       "score_detail": {
-        "fresh": 0.8179129794024633,
+        "fresh": 0.7937402113069005,
         "trust": 1,
         "relevance": 0
       },
-      "score": 0.791
-    },
-    {
-      "id": "https://bbc.co.uk/programmes/p0pv6rqq?at_medium=RSS&at_campaign=rss",
-      "ts": 1797721137000,
-      "url": "https://bbc.co.uk/programmes/p0pv6rqq?at_medium=RSS&at_campaign=rss",
-      "domain": "bbc.co.uk",
-      "trust": "bbc",
-      "tags": [],
-      "players": [],
-      "ja": "Why Spurs should have been given a penalty in Liverpool loss",
-      "en": "Why Spurs should have been given a penalty in Liverpool loss",
-      "text_for_match": "Why Spurs should have been given a penalty in Liverpool loss Why Spurs should have been given a penalty in Liverpool loss Why Spurs should have been given a penalty in Liverpool loss",
-      "score_detail": {
-        "fresh": 0.809788610424504,
-        "trust": 1,
-        "relevance": 0
-      },
-      "score": 0.786
+      "score": 0.776
     },
     {
       "id": "https://bbc.co.uk/sport/football/articles/c67020dp5117o?at_medium=RSS&at_campaign=rss",
@@ -1017,11 +1144,11 @@
       "en": "'Thief of our own wallets again' - Reedijk bemoans Hibs collapse",
       "text_for_match": "'Thief of our own wallets again' - Reedijk bemoans Hibs collapse After yet another disappointing result at Easter Road, Hibernian head coach Marink Reedijk bemoans the \"easy mistakes\" made by his players. After yet another disappointing result at Easter Road, Hibernian head coach Marink Reedijk bemoans the \"easy mistakes\" made by his players.",
       "score_detail": {
-        "fresh": 0.8079737761169802,
+        "fresh": 0.7840947532756499,
         "trust": 1,
         "relevance": 0
       },
-      "score": 0.785
+      "score": 0.77
     },
     {
       "id": "https://bbc.co.uk/sport/football/articles/cr15e59v5ggdo?at_medium=RSS&at_campaign=rss",
@@ -1035,11 +1162,11 @@
       "en": "Pochettino was once his 'protection', now Arteta is the benchmark",
       "text_for_match": "Pochettino was once his 'protection', now Arteta is the benchmark Mikel Arteta has overseen a big transformation at Arsenal since taking charge in his first managerial role seven years ago, but what lies ahead for the Spaniard? Mikel Arteta has overseen a big transformation at Arsenal since taking charge in his first managerial role seven years ago, but what lies ahead for the Spaniard?",
       "score_detail": {
-        "fresh": 0.8061392953560945,
+        "fresh": 0.7823144891357562,
         "trust": 1,
         "relevance": 0
       },
-      "score": 0.784
+      "score": 0.769
     },
     {
       "id": "https://bbc.co.uk/sport/football/videos/ck0jxjl1ejq2o?at_medium=RSS&at_campaign=rss",
@@ -1053,11 +1180,11 @@
       "en": "\"Three points was all I wanted for Christmas\" says Liverpool fan",
       "text_for_match": "\"Three points was all I wanted for Christmas\" says Liverpool fan Liverpool fan Nahyan Chowdhury on the club's victory against Spurs, the irony of Cody Gakpo getting both goals and their rivals for the top four. Liverpool fan Nahyan Chowdhury on the club's victory against Spurs, the irony of Cody Gakpo getting both goals and their rivals for the top four.",
       "score_detail": {
-        "fresh": 0.8006800763004839,
+        "fresh": 0.777016612960791,
         "trust": 1,
         "relevance": 0
       },
-      "score": 0.78
+      "score": 0.766
     },
     {
       "id": "https://bbc.co.uk/sport/football/videos/cwdr1r44r32mo?at_medium=RSS&at_campaign=rss",
@@ -1071,11 +1198,11 @@
       "en": "Liverpool loss shows Spurs' need for attacking improvement says fan",
       "text_for_match": "Liverpool loss shows Spurs' need for attacking improvement says fan Spurs fan Kish Patel speaks about the club's defeat against Liverpool, the one key difference between the two sides and the improvement Roberto de Zerbi's team has shown. Spurs fan Kish Patel speaks about the club's defeat against Liverpool, the one key difference between the two sides and the improvement Roberto de Zerbi's team has shown. ",
       "score_detail": {
-        "fresh": 0.7956002936292866,
+        "fresh": 0.772086959229443,
         "trust": 1,
         "relevance": 0
       },
-      "score": 0.777
+      "score": 0.763
     },
     {
       "id": "https://bbc.co.uk/sport/football/videos/cvn0d07gz05jo?at_medium=RSS&at_campaign=rss",
@@ -1089,11 +1216,11 @@
       "en": "Spurs denied 'clear penalty' in Liverpool defeat - De Zerbi",
       "text_for_match": "Spurs denied 'clear penalty' in Liverpool defeat - De Zerbi Tottenham manager Roberto De Zerbi questions VAR's decision not to award his side a penalty for Bradley Barcola's challenge on Destiny Udogie following their 2-1 Premier League defeat at Liverpool. Tottenham manager Roberto De Zerbi questions VAR's decision not to award his side a penalty for Bradley Barcola's challenge on Destiny Udogie following their 2-1 Premier League defeat at Liverpool.",
       "score_detail": {
-        "fresh": 0.7921631914079957,
+        "fresh": 0.7687514378327734,
         "trust": 1,
         "relevance": 0
       },
-      "score": 0.775
+      "score": 0.761
     },
     {
       "id": "https://bbc.co.uk/sport/football/videos/cmz7475p3gw9o?at_medium=RSS&at_campaign=rss",
@@ -1107,11 +1234,11 @@
       "en": "\"Special, special times at Leeds\" says fan",
       "text_for_match": "\"Special, special times at Leeds\" says fan Leeds fan Lewis Deighton speaks about the club's victory against Fulham, the players who starred and the Christmas treat of seeing Manchester United down at the other end of the table. Leeds fan Lewis Deighton speaks about the club's victory against Fulham, the players who starred and the Christmas treat of seeing Manchester United down at the other end of the table.",
       "score_detail": {
-        "fresh": 0.7913459162469257,
+        "fresh": 0.767958316589585,
         "trust": 1,
         "relevance": 0
       },
-      "score": 0.775
+      "score": 0.761
     },
     {
       "id": "https://bbc.co.uk/sport/football/videos/cx8dvllr906vo?at_medium=RSS&at_campaign=rss",
@@ -1125,11 +1252,11 @@
       "en": "Gakpo nets twice as Liverpool beat Spurs to keep pressure on top two ",
       "text_for_match": "Gakpo nets twice as Liverpool beat Spurs to keep pressure on top two  Cody Gakpo's double gives Liverpool a 2-1 win over Tottenham in a tightly contested fixture, to move third in the Premier League. Cody Gakpo's double gives Liverpool a 2-1 win over Tottenham in a tightly contested fixture, to move third in the Premier League.",
       "score_detail": {
-        "fresh": 0.7890489462858238,
+        "fresh": 0.7657292317502387,
         "trust": 1,
         "relevance": 0
       },
-      "score": 0.773
+      "score": 0.759
     },
     {
       "id": "https://bbc.co.uk/sport/football/articles/crkgvg1k3qdyo?at_medium=RSS&at_campaign=rss",
@@ -1143,11 +1270,11 @@
       "en": "Gakpo stars while Solanke flops - player ratings for Liverpool v Spurs",
       "text_for_match": "Gakpo stars while Solanke flops - player ratings for Liverpool v Spurs How Liverpool and Tottenham's players rated in their Premier League match at Anfield. How Liverpool and Tottenham's players rated in their Premier League match at Anfield.",
       "score_detail": {
-        "fresh": 0.782457380757587,
+        "fresh": 0.759332474702749,
         "trust": 1,
         "relevance": 0
       },
-      "score": 0.769
+      "score": 0.756
     },
     {
       "id": "https://bbc.co.uk/sport/football/articles/cvde1epdw0jzo?at_medium=RSS&at_campaign=rss",
@@ -1161,11 +1288,11 @@
       "en": "'Best referees in the galaxy' - Arbeloa fumes after loss",
       "text_for_match": "'Best referees in the galaxy' - Arbeloa fumes after loss Fulham boss Alvaro Arbeloa sarcastically states he has to say the Premier League has \"the best referees in the galaxy\" after several decisions in the 3-0 defeat by Leeds. Fulham boss Alvaro Arbeloa sarcastically states he has to say the Premier League has \"the best referees in the galaxy\" after several decisions in the 3-0 defeat by Leeds.",
       "score_detail": {
-        "fresh": 0.7801945562388699,
+        "fresh": 0.7571365261643738,
         "trust": 1,
         "relevance": 0
       },
-      "score": 0.768
+      "score": 0.754
     },
     {
       "id": "https://bbc.co.uk/sport/football/articles/cmkg5gpyzp8po?at_medium=RSS&at_campaign=rss",
@@ -1179,11 +1306,11 @@
       "en": "How do you solve a problem like  Mavropanos?",
       "text_for_match": "How do you solve a problem like  Mavropanos? Konstantinos Mavropanos again shows what a special attacking threat he is in the Championship for re-galvanised West Ham United. Konstantinos Mavropanos again shows what a special attacking threat he is in the Championship for re-galvanised West Ham United.",
       "score_detail": {
-        "fresh": 0.7785876145340412,
+        "fresh": 0.7555770763445648,
         "trust": 1,
         "relevance": 0
       },
-      "score": 0.767
+      "score": 0.753
     },
     {
       "id": "https://bbc.co.uk/sport/football/videos/cvy0e028pepyo?at_medium=RSS&at_campaign=rss",
@@ -1197,11 +1324,11 @@
       "en": "Arbeloa wasn't impressed with officiating in defeat to Leeds",
       "text_for_match": "Arbeloa wasn't impressed with officiating in defeat to Leeds Fulham head coach Alvaro Arbeloa wasn't happy with some decisions from the referee in his side's 3-0 loss to Leeds, including the sending off of defender Antonee Robinson. Fulham head coach Alvaro Arbeloa wasn't happy with some decisions from the referee in his side's 3-0 loss to Leeds, including the sending off of defender Antonee Robinson.",
       "score_detail": {
-        "fresh": 0.7779049908602038,
+        "fresh": 0.754914627070914,
         "trust": 1,
         "relevance": 0
       },
-      "score": 0.767
+      "score": 0.753
     },
     {
       "id": "https://bbc.co.uk/sport/football/articles/cmn505p16d15o?at_medium=RSS&at_campaign=rss",
@@ -1215,29 +1342,11 @@
       "en": "Wolves boss Cesar Peixoto reacts to Norwich defeat",
       "text_for_match": "Wolves boss Cesar Peixoto reacts to Norwich defeat Wolverhampton Wanderers boss Cesar Peixoto reacts to his side's 3-1 defeat to Norwich City Wolverhampton Wanderers boss Cesar Peixoto reacts to his side's 3-1 defeat to Norwich City",
       "score_detail": {
-        "fresh": 0.7777240295403305,
+        "fresh": 0.7547390139190362,
         "trust": 1,
         "relevance": 0
       },
-      "score": 0.767
-    },
-    {
-      "id": "https://bbc.co.uk/sport/football/videos/c58j4jvged9xo?at_medium=RSS&at_campaign=rss",
-      "ts": 1797705158000,
-      "url": "https://bbc.co.uk/sport/football/videos/c58j4jvged9xo?at_medium=RSS&at_campaign=rss",
-      "domain": "bbc.co.uk",
-      "trust": "bbc",
-      "tags": [],
-      "players": [],
-      "ja": "Fulham fan: ‘Robinson’s red card killed us’ in Leeds defeat",
-      "en": "Fulham fan: ‘Robinson’s red card killed us’ in Leeds defeat",
-      "text_for_match": "Fulham fan: ‘Robinson’s red card killed us’ in Leeds defeat Fulham fan John Charles said his team had the edge over Leeds in the first half until Antonee Robinson's red card. Fulham fan John Charles said his team had the edge over Leeds in the first half until Antonee Robinson's red card. \n",
-      "score_detail": {
-        "fresh": 0.7759146550911195,
-        "trust": 1,
-        "relevance": 0
-      },
-      "score": 0.766
+      "score": 0.753
     },
     {
       "id": "https://bbc.co.uk/sport/football/videos/cq4gnngd14npo?at_medium=RSS&at_campaign=rss",
@@ -1253,11 +1362,29 @@
       "en": "Meet the people offering mental health support at Spurs",
       "text_for_match": "Meet the people offering mental health support at Spurs BBC Sport finds out how Tottenham are providing mental health support to fans on matchday. BBC Sport finds out how Tottenham are providing mental health support to fans on matchday. ",
       "score_detail": {
-        "fresh": 0.7203157535027549,
+        "fresh": 0.699027393856325,
         "trust": 1,
         "relevance": 0.3333333333333333
       },
-      "score": 0.766
+      "score": 0.753
+    },
+    {
+      "id": "https://bbc.co.uk/sport/football/videos/c58j4jvged9xo?at_medium=RSS&at_campaign=rss",
+      "ts": 1797705158000,
+      "url": "https://bbc.co.uk/sport/football/videos/c58j4jvged9xo?at_medium=RSS&at_campaign=rss",
+      "domain": "bbc.co.uk",
+      "trust": "bbc",
+      "tags": [],
+      "players": [],
+      "ja": "Fulham fan: ‘Robinson’s red card killed us’ in Leeds defeat",
+      "en": "Fulham fan: ‘Robinson’s red card killed us’ in Leeds defeat",
+      "text_for_match": "Fulham fan: ‘Robinson’s red card killed us’ in Leeds defeat Fulham fan John Charles said his team had the edge over Leeds in the first half until Antonee Robinson's red card. Fulham fan John Charles said his team had the edge over Leeds in the first half until Antonee Robinson's red card. \n",
+      "score_detail": {
+        "fresh": 0.752983114093728,
+        "trust": 1,
+        "relevance": 0
+      },
+      "score": 0.752
     },
     {
       "id": "https://bbc.co.uk/sport/football/articles/cwx2e23g8zvxo?at_medium=RSS&at_campaign=rss",
@@ -1271,11 +1398,11 @@
       "en": "Jaissle's improving Newcastle are Premier League's best away team",
       "text_for_match": "Jaissle's improving Newcastle are Premier League's best away team Newcastle supporters suffered a painful experience in their last match at St James' Park with a derby loss to Sunderland, but the Magpies' travelling fans are having plenty to celebrate. Newcastle supporters suffered a painful experience in their last match at St James' Park with a derby loss to Sunderland, but the Magpies' travelling fans are having plenty to celebrate.",
       "score_detail": {
-        "fresh": 0.7688013866596196,
+        "fresh": 0.7460800726576742,
         "trust": 1,
         "relevance": 0
       },
-      "score": 0.761
+      "score": 0.748
     },
     {
       "id": "https://bbc.co.uk/sport/football/videos/cmglrldy5z19o?at_medium=RSS&at_campaign=rss",
@@ -1289,11 +1416,11 @@
       "en": "Red cards are costing Brentford says fan",
       "text_for_match": "Red cards are costing Brentford says fan Brentford fan Michael Johnston speaks about the club's defeat against Newcastle, the club's discipline and the points it's making them drop. Brentford fan Michael Johnston speaks about the club's defeat against Newcastle, the club's discipline and the points it's making them drop. ",
       "score_detail": {
-        "fresh": 0.7619835528609459,
+        "fresh": 0.7394637345186608,
         "trust": 1,
         "relevance": 0
       },
-      "score": 0.757
+      "score": 0.744
     },
     {
       "id": "https://bbc.co.uk/sport/football/videos/c6dj1jm0pwyyo?at_medium=RSS&at_campaign=rss",
@@ -1307,11 +1434,11 @@
       "en": "Newcastle win has fan dreaming of more success",
       "text_for_match": "Newcastle win has fan dreaming of more success Newcastle fan Raul Kohli speaks about the club's victory against Brentford, the players that have proven their worth this season and the hopes for Europe... or maybe even the title? Newcastle fan Raul Kohli speaks about the club's victory against Brentford, the players that have proven their worth this season and the hopes for Europe... or maybe even the title?",
       "score_detail": {
-        "fresh": 0.7562690185865953,
+        "fresh": 0.7339180887633419,
         "trust": 1,
         "relevance": 0
       },
-      "score": 0.754
+      "score": 0.74
     },
     {
       "id": "https://bbc.co.uk/sport/football/articles/c6z0kkke9e0xo?at_medium=RSS&at_campaign=rss",
@@ -1327,11 +1454,11 @@
       "en": "Rays of hope in difficult times - what to look out for in the EFL",
       "text_for_match": "Rays of hope in difficult times - what to look out for in the EFL Here are five things to look out for across the EFL, including Norwich's show of support for Philippe Clement. Here are five things to look out for across the EFL, including Norwich's show of support for Philippe Clement.",
       "score_detail": {
-        "fresh": 0.5943412416585225,
+        "fresh": 0.5767759585953582,
         "trust": 1,
         "relevance": 0.6666666666666666
       },
-      "score": 0.723
+      "score": 0.713
     },
     {
       "id": "https://bbc.co.uk/sport/football/articles/cmgrevlzevzwo?at_medium=RSS&at_campaign=rss",
@@ -1345,11 +1472,11 @@
       "en": "Fernandez v Cherki - Man City's revolving door at number 10",
       "text_for_match": "Fernandez v Cherki - Man City's revolving door at number 10 BBC Sport analyses the evolution of Manchester City’s midfield, focusing on the differing profiles of Enzo Fernandez and Rayan Cherki. BBC Sport analyses the evolution of Manchester City’s midfield, focusing on the differing profiles of Enzo Fernandez and Rayan Cherki.",
       "score_detail": {
-        "fresh": 0.6987438673925821,
+        "fresh": 0.6780930476965586,
         "trust": 1,
         "relevance": 0
       },
-      "score": 0.719
+      "score": 0.707
     },
     {
       "id": "https://bbc.co.uk/sport/football/articles/cmwy8qeqpyjdo?at_medium=RSS&at_campaign=rss",
@@ -1363,11 +1490,11 @@
       "en": "The people in football with a mission to save lives",
       "text_for_match": "The people in football with a mission to save lives This season all 20 teams are taking part in the Premier League's Together Against Suicide campaign. This season all 20 teams are taking part in the Premier League's Together Against Suicide campaign. \n ",
       "score_detail": {
-        "fresh": 0.6896734395889124,
+        "fresh": 0.6692906891781885,
         "trust": 1,
         "relevance": 0
       },
-      "score": 0.714
+      "score": 0.702
     },
     {
       "id": "https://bbc.co.uk/sport/football/articles/cm70221j90ypo?at_medium=RSS&at_campaign=rss",
@@ -1383,11 +1510,11 @@
       "en": "Nyoni - the teenage midfielder who saved Liverpool a fortune",
       "text_for_match": "Nyoni - the teenage midfielder who saved Liverpool a fortune Liverpool's teenage midfielder Trey Nyoni discusses how he has exceeded his own expectations this season, scoring the \"perfect goal\" and working under Andoni Iraola. Liverpool's teenage midfielder Trey Nyoni discusses how he has exceeded his own expectations this season, scoring the \"perfect goal\" and working under Andoni Iraola.",
       "score_detail": {
-        "fresh": 0.6086156630851007,
+        "fresh": 0.5906285108408225,
         "trust": 1,
         "relevance": 0.3333333333333333
       },
-      "score": 0.699
+      "score": 0.688
     },
     {
       "id": "https://bbc.co.uk/sport/football/videos/c64gnn1034gdo?at_medium=RSS&at_campaign=rss",
@@ -1403,11 +1530,11 @@
       "en": "Brighton fan reflects on 'unbelievable day out in Athens'",
       "text_for_match": "Brighton fan reflects on 'unbelievable day out in Athens' Not the result he wanted, but Brighton fan Maz Mirzadeh was happy to see his side progress to the Conference League last 16 despite a VAR decision going against them Not the result he wanted, but Brighton fan Maz Mirzadeh was happy to see his side progress to the Conference League last 16 despite a VAR decision going against them",
       "score_detail": {
-        "fresh": 0.558291106378079,
+        "fresh": 0.5417912564134143,
         "trust": 1,
         "relevance": 0.3333333333333333
       },
-      "score": 0.668
+      "score": 0.658
     },
     {
       "id": "https://bbc.co.uk/news/articles/cmj4r4x5x8yyo?at_medium=RSS&at_campaign=rss",
@@ -1421,11 +1548,11 @@
       "en": "Liverpool star pays community centre surprise Christmas visit",
       "text_for_match": "Liverpool star pays community centre surprise Christmas visit Szoboszlai visited Southdene Community Centre, Kirkby, bringing toys, pyjamas and selection boxes. Szoboszlai visited Southdene Community Centre, Kirkby, bringing toys, pyjamas and selection boxes.\n\n",
       "score_detail": {
-        "fresh": 0.6054939234126533,
+        "fresh": 0.5875990317034896,
         "trust": 1,
         "relevance": 0
       },
-      "score": 0.663
+      "score": 0.653
     },
     {
       "id": "https://bbc.co.uk/news/videos/c539g9lyy0lpo?at_medium=RSS&at_campaign=rss",
@@ -1439,11 +1566,11 @@
       "en": "Six-year-old Everton fan Holly meets her favourite player",
       "text_for_match": "Six-year-old Everton fan Holly meets her favourite player Holly, who has a rare and aggressive form of cancer, met Jack Grealish and other players when they visited Alder Hey Children’s Hospital for Christmas. Holly, who has a rare and aggressive form of cancer, met Jack Grealish and other players when they visited Alder Hey Children’s Hospital for Christmas. ",
       "score_detail": {
-        "fresh": 0.6053708767855797,
+        "fresh": 0.5874796216216917,
         "trust": 1,
         "relevance": 0
       },
-      "score": 0.663
+      "score": 0.652
     },
     {
       "id": "https://bbc.co.uk/sport/football/videos/cm1dvd565wvyo?at_medium=RSS&at_campaign=rss",
@@ -1457,11 +1584,11 @@
       "en": "Frank brings notes to fixture pile-up rant",
       "text_for_match": "Frank brings notes to fixture pile-up rant Crystal Palace manager Thomas Frank brought pages of notes to his news conference to complain about fixture congestion. Crystal Palace manager Thomas Frank brought pages of notes to his news conference to complain about fixture congestion.",
       "score_detail": {
-        "fresh": 0.6051297131977577,
+        "fresh": 0.5872455854320506,
         "trust": 1,
         "relevance": 0
       },
-      "score": 0.663
+      "score": 0.652
     },
     {
       "id": "https://bbc.co.uk/sport/football/articles/cj3vgvk9g54zo?at_medium=RSS&at_campaign=rss",
@@ -1475,11 +1602,11 @@
       "en": "Football regulator opens investigation into Hull City ",
       "text_for_match": "Football regulator opens investigation into Hull City  The independent football regulator begins an investigation into a potential breach of the Football Governance Act at Hull City. The independent football regulator begins an investigation into a potential breach of the Football Governance Act at Hull City.",
       "score_detail": {
-        "fresh": 0.6048546774468764,
+        "fresh": 0.5869786781442105,
         "trust": 1,
         "relevance": 0
       },
-      "score": 0.663
+      "score": 0.652
     },
     {
       "id": "https://bbc.co.uk/sport/football/articles/cjkgkgwvv9yko?at_medium=RSS&at_campaign=rss",
@@ -1493,11 +1620,11 @@
       "en": "Frank 'irritated and angry' as Palace face 14 matches in 45 days",
       "text_for_match": "Frank 'irritated and angry' as Palace face 14 matches in 45 days Thomas Frank says he is \"irritated and angry\" about Crystal Palace's upcoming schedule as the manager arrives at Friday's news conference armed with sheets of A4 paper to highlight player welfare issues. Thomas Frank says he is \"irritated and angry\" about Crystal Palace's upcoming schedule as the manager arrives at Friday's news conference armed with sheets of A4 paper to highlight player welfare issues.",
       "score_detail": {
-        "fresh": 0.6038575092141332,
+        "fresh": 0.5860109804261179,
         "trust": 1,
         "relevance": 0
       },
-      "score": 0.662
+      "score": 0.652
     },
     {
       "id": "https://bbc.co.uk/sport/football/videos/ck3rgrd1yvgxo?at_medium=RSS&at_campaign=rss",
@@ -1511,11 +1638,11 @@
       "en": "Buy, hold or sell Jackson on FPL?",
       "text_for_match": "Buy, hold or sell Jackson on FPL? FPL expert Gianni Buttice gives his thoughts on keeping Nicolas Jackson in your team ahead of Gameweek 16. FPL expert Gianni Buttice gives his thoughts on keeping Nicolas Jackson in your team ahead of Gameweek 16.",
       "score_detail": {
-        "fresh": 0.5936312155617225,
+        "fresh": 0.5760869167555781,
         "trust": 1,
         "relevance": 0
       },
-      "score": 0.656
+      "score": 0.646
     },
     {
       "id": "https://bbc.co.uk/sport/football/videos/cw07447mv01no?at_medium=RSS&at_campaign=rss",
@@ -1529,11 +1656,11 @@
       "en": "Do Manchester United need to spend big to stay up?",
       "text_for_match": "Do Manchester United need to spend big to stay up? Manchester United head coach Mauricio Pochettino was asked about potential transfer market action for the club in January and whether they need to spend big in order to survive relegation. Manchester United head coach Mauricio Pochettino was asked about potential transfer market action for the club in January and whether they need to spend big in order to survive relegation.\n\n\n",
       "score_detail": {
-        "fresh": 0.582439982523002,
+        "fresh": 0.5652264317154357,
         "trust": 1,
         "relevance": 0
       },
-      "score": 0.649
+      "score": 0.639
     },
     {
       "id": "https://bbc.co.uk/sport/football/articles/c804www9gqpwo?at_medium=RSS&at_campaign=rss",
@@ -1547,29 +1674,11 @@
       "en": "Players will be happy to join Man City - Maresca",
       "text_for_match": "Players will be happy to join Man City - Maresca Manchester City are not planning on making signings in January but players will be \"very happy\" to join despite potential sanctions hanging over the club for breaching the Premier League's financial rules, says manager Enzo Maresca. Manchester City are not planning on making signings in January but players will be \"very happy\" to join despite potential sanctions hanging over the club for breaching the Premier League's financial rules, says manager Enzo Maresca.",
       "score_detail": {
-        "fresh": 0.5809808326271206,
+        "fresh": 0.5638104058351137,
         "trust": 1,
         "relevance": 0
       },
-      "score": 0.649
-    },
-    {
-      "id": "https://bbc.co.uk/sport/football/articles/cm4gnnn93nzgo?at_medium=RSS&at_campaign=rss",
-      "ts": 1797594753000,
-      "url": "https://bbc.co.uk/sport/football/articles/cm4gnnn93nzgo?at_medium=RSS&at_campaign=rss",
-      "domain": "bbc.co.uk",
-      "trust": "bbc",
-      "tags": [],
-      "players": [],
-      "ja": "Man Utd boss Pochettino happy with Rashford talks",
-      "en": "Man Utd boss Pochettino happy with Rashford talks",
-      "text_for_match": "Man Utd boss Pochettino happy with Rashford talks Manchester United head coach Mauricio Pochettino says he has had a good conversation with striker Marcus Rashford. Manchester United head coach Mauricio Pochettino says he has had a good conversation with striker Marcus Rashford.",
-      "score_detail": {
-        "fresh": 0.5775527660494645,
-        "trust": 1,
-        "relevance": 0
-      },
-      "score": 0.647
+      "score": 0.638
     },
     {
       "id": "https://bbc.co.uk/sport/football/articles/ckp800ld82mpo?at_medium=RSS&at_campaign=rss",
@@ -1586,11 +1695,29 @@
       "en": "'Special' Nyoni impresses as youngsters bring excitement back to Anfield",
       "text_for_match": "'Special' Nyoni impresses as youngsters bring excitement back to Anfield Teenager Trey Nyoni's breakout season continues as he scores a special individual goal to put Liverpool into the EFL Cup semi-finals. Teenager Trey Nyoni's breakout season continues as he scores a special individual goal to put Liverpool into the EFL Cup semi-finals. ",
       "score_detail": {
-        "fresh": 0.4086766180660478,
+        "fresh": 0.3965985054020251,
         "trust": 1,
         "relevance": 1
       },
-      "score": 0.645
+      "score": 0.638
+    },
+    {
+      "id": "https://bbc.co.uk/sport/football/articles/cm4gnnn93nzgo?at_medium=RSS&at_campaign=rss",
+      "ts": 1797594753000,
+      "url": "https://bbc.co.uk/sport/football/articles/cm4gnnn93nzgo?at_medium=RSS&at_campaign=rss",
+      "domain": "bbc.co.uk",
+      "trust": "bbc",
+      "tags": [],
+      "players": [],
+      "ja": "Man Utd boss Pochettino happy with Rashford talks",
+      "en": "Man Utd boss Pochettino happy with Rashford talks",
+      "text_for_match": "Man Utd boss Pochettino happy with Rashford talks Manchester United head coach Mauricio Pochettino says he has had a good conversation with striker Marcus Rashford. Manchester United head coach Mauricio Pochettino says he has had a good conversation with striker Marcus Rashford.",
+      "score_detail": {
+        "fresh": 0.5604836530408117,
+        "trust": 1,
+        "relevance": 0
+      },
+      "score": 0.636
     },
     {
       "id": "https://bbc.co.uk/sport/football/videos/cq23jjjr059lo?at_medium=RSS&at_campaign=rss",
@@ -1604,11 +1731,11 @@
       "en": "Maresca on Haaland's Santa stunt",
       "text_for_match": "Maresca on Haaland's Santa stunt Manchester City head coach Enzo Maresca was asked about Erling Haaland surprising families in Manchester by going undercover dressed as Santa in a recent YouTube video. Manchester City head coach Enzo Maresca was asked about Erling Haaland surprising families in Manchester by going undercover dressed as Santa in a recent YouTube video.",
       "score_detail": {
-        "fresh": 0.5733731566559145,
+        "fresh": 0.5564275686812746,
         "trust": 1,
         "relevance": 0
       },
-      "score": 0.644
+      "score": 0.634
     },
     {
       "id": "https://bbc.co.uk/sport/football/videos/cj3vggg6rwd0o?at_medium=RSS&at_campaign=rss",
@@ -1622,11 +1749,11 @@
       "en": "'You might think I'm crazy' - Arsenal v Man Utd predictions",
       "text_for_match": "'You might think I'm crazy' - Arsenal v Man Utd predictions Arsenal fan MK and Man Utd fan Beth Tucker give their thoughts ahead of their clubs' Premier League showdown on Sunday at the Emirates Arsenal fan MK and Man Utd fan Beth Tucker give their thoughts ahead of their clubs' Premier League showdown on Sunday at the Emirates",
       "score_detail": {
-        "fresh": 0.5725411776384088,
+        "fresh": 0.5556201781424422,
         "trust": 1,
         "relevance": 0
       },
-      "score": 0.644
+      "score": 0.633
     },
     {
       "id": "https://bbc.co.uk/sport/football/articles/cmewvvdgnk5ko?at_medium=RSS&at_campaign=rss",
@@ -1640,11 +1767,11 @@
       "en": "Araujo opens up on Barca struggles, sleeping tablets and Reds move",
       "text_for_match": "Araujo opens up on Barca struggles, sleeping tablets and Reds move Ronald Araujo's parents would wrap cloth bandages around his ankles to stop him being kicked. Now he's becoming a favourite at Liverpool. Ronald Araujo's parents would wrap cloth bandages around his ankles to stop him being kicked. Now he's becoming a favourite at Liverpool.",
       "score_detail": {
-        "fresh": 0.563185490786873,
+        "fresh": 0.5465409911806648,
         "trust": 1,
         "relevance": 0
       },
-      "score": 0.638
+      "score": 0.628
     },
     {
       "id": "https://bbc.co.uk/sport/football/videos/c6lym3k4xvjeo?at_medium=RSS&at_campaign=rss",
@@ -1658,11 +1785,11 @@
       "en": "Man Utd fan tackles relegation dilemma",
       "text_for_match": "Man Utd fan tackles relegation dilemma Man Utd fan Jay Motty fears the Glazers could still end up staying even if the club are relegated. Man Utd fan Jay Motty fears the Glazers could still end up staying even if the club are relegated.",
       "score_detail": {
-        "fresh": 0.5587899812224469,
+        "fresh": 0.5422753874082221,
         "trust": 1,
         "relevance": 0
       },
-      "score": 0.635
+      "score": 0.625
     },
     {
       "id": "https://bbc.co.uk/sport/football/articles/cme8770r5y50o?at_medium=RSS&at_campaign=rss",
@@ -1676,11 +1803,11 @@
       "en": "92 of 92: 'Shambolic' Rotherham struggling to arrest slide",
       "text_for_match": "92 of 92: 'Shambolic' Rotherham struggling to arrest slide BBC Sport looks at how Rotherham United have gone from the Championship to bottom of the Football League in three seasons. BBC Sport looks at how Rotherham United have gone from the Championship to bottom of the Football League in three seasons.",
       "score_detail": {
-        "fresh": 0.5577822355534305,
+        "fresh": 0.5412974248615793,
         "trust": 1,
         "relevance": 0
       },
-      "score": 0.635
+      "score": 0.625
     },
     {
       "id": "https://bbc.co.uk/sport/football/articles/cm79p57xg881o?at_medium=RSS&at_campaign=rss",
@@ -1694,11 +1821,11 @@
       "en": "'Bring on relegation' - why some Man Utd fans want the drop",
       "text_for_match": "'Bring on relegation' - why some Man Utd fans want the drop Some Manchester United fans want the club to get relegated because they believe it will lead to a change of ownership - but is that certain to happen? Some Manchester United fans want the club to get relegated because they believe it will lead to a change of ownership - but is that certain to happen?",
       "score_detail": {
-        "fresh": 0.5576345857578823,
+        "fresh": 0.5411541387383985,
         "trust": 1,
         "relevance": 0
       },
-      "score": 0.635
+      "score": 0.625
     },
     {
       "id": "https://bbc.co.uk/sport/football/videos/c6e3dd0x4zz2o?at_medium=RSS&at_campaign=rss",
@@ -1712,11 +1839,11 @@
       "en": "Everton fan reacts to 'worst outcome' EFL Cup draw",
       "text_for_match": "Everton fan reacts to 'worst outcome' EFL Cup draw Everton fan Sarah Halpin is happy to see Everton reach their first cup semi-final in ten years, but is aware of the 'massive task' that awaits them in the form of Man City Everton fan Sarah Halpin is happy to see Everton reach their first cup semi-final in ten years, but is aware of the 'massive task' that awaits them in the form of Man City",
       "score_detail": {
-        "fresh": 0.554980594575686,
+        "fresh": 0.5385785841564157,
         "trust": 1,
         "relevance": 0
       },
-      "score": 0.633
+      "score": 0.623
     },
     {
       "id": "https://bbc.co.uk/sport/football/articles/c8vg22q2z269o?at_medium=RSS&at_campaign=rss",
@@ -1730,11 +1857,11 @@
       "en": "Time to buy Chelsea attackers? FPL gameweek 16 dilemmas",
       "text_for_match": "Time to buy Chelsea attackers? FPL gameweek 16 dilemmas BBC Sport FPL expert Gianni Buttice looks at some of the biggest dilemmas facing Fantasy Premier League managers heading into gameweek 16. BBC Sport FPL expert Gianni Buttice looks at some of the biggest dilemmas facing Fantasy Premier League managers heading into gameweek 16.",
       "score_detail": {
-        "fresh": 0.5520734289959931,
+        "fresh": 0.535757337545052,
         "trust": 1,
         "relevance": 0
       },
-      "score": 0.631
+      "score": 0.621
     },
     {
       "id": "https://bbc.co.uk/sport/football/articles/cklyeeld5eg3o?at_medium=RSS&at_campaign=rss",
@@ -1748,11 +1875,11 @@
       "en": "Man City to face Everton, Liverpool land Palace in EFL Cup semis",
       "text_for_match": "Man City to face Everton, Liverpool land Palace in EFL Cup semis Holders Manchester City will face Everton in the semi-finals of the Carabao Cup, with Liverpool taking on Crystal Palace. Holders Manchester City will face Everton in the semi-finals of the Carabao Cup, with Liverpool taking on Crystal Palace.",
       "score_detail": {
-        "fresh": 0.5078060575906601,
+        "fresh": 0.4927982531214992,
         "trust": 1,
         "relevance": 0
       },
-      "score": 0.605
+      "score": 0.596
     },
     {
       "id": "https://bbc.co.uk/sport/football/videos/cj7522dy0571o?at_medium=RSS&at_campaign=rss",
@@ -1768,29 +1895,11 @@
       "en": "Liverpool fan calls Nyoni league's 'best young prospect'",
       "text_for_match": "Liverpool fan calls Nyoni league's 'best young prospect' Liverpool fan Abigail Rudkin praises Trey Nyoni after his goal and standout display against Bournemouth. Liverpool fan Abigail Rudkin praises Trey Nyoni after his goal and standout display against Bournemouth.",
       "score_detail": {
-        "fresh": 0.443245125485334,
+        "fresh": 0.4301453680567709,
         "trust": 1,
         "relevance": 0.3333333333333333
       },
-      "score": 0.599
-    },
-    {
-      "id": "https://bbc.co.uk/sport/football/articles/cr894483je4eo?at_medium=RSS&at_campaign=rss",
-      "ts": 1797535456000,
-      "url": "https://bbc.co.uk/sport/football/articles/cr894483je4eo?at_medium=RSS&at_campaign=rss",
-      "domain": "bbc.co.uk",
-      "trust": "bbc",
-      "tags": [],
-      "players": [],
-      "ja": "Two men charged as Spurs' Udogie allegedly threatened with gun",
-      "en": "Two men charged as Spurs' Udogie allegedly threatened with gun",
-      "text_for_match": "Two men charged as Spurs' Udogie allegedly threatened with gun A football agent is one of two men to be charged by police after Tottenham defender Destiny Udogie is allegedly threatened with an imitation gun. A football agent is one of two men to be charged by police after Tottenham defender Destiny Udogie is allegedly threatened with an imitation gun. ",
-      "score_detail": {
-        "fresh": 0.4928619031835968,
-        "trust": 1,
-        "relevance": 0
-      },
-      "score": 0.596
+      "score": 0.591
     },
     {
       "id": "https://bbc.co.uk/sport/football/articles/cm702pze6r5no?at_medium=RSS&at_campaign=rss",
@@ -1806,11 +1915,29 @@
       "en": "Can Palmer salvage his season with Chelsea?",
       "text_for_match": "Can Palmer salvage his season with Chelsea? Can Chelsea's Cole Palmer salvage his disappointing season after showing signs of a return to form, asks chief football writer Phil McNulty? Can Chelsea's Cole Palmer salvage his disappointing season after showing signs of a return to form, asks chief football writer Phil McNulty?",
       "score_detail": {
-        "fresh": 0.43833098376219287,
+        "fresh": 0.42537645988689726,
         "trust": 1,
         "relevance": 0.3333333333333333
       },
-      "score": 0.596
+      "score": 0.589
+    },
+    {
+      "id": "https://bbc.co.uk/sport/football/articles/cr894483je4eo?at_medium=RSS&at_campaign=rss",
+      "ts": 1797535456000,
+      "url": "https://bbc.co.uk/sport/football/articles/cr894483je4eo?at_medium=RSS&at_campaign=rss",
+      "domain": "bbc.co.uk",
+      "trust": "bbc",
+      "tags": [],
+      "players": [],
+      "ja": "Two men charged as Spurs' Udogie allegedly threatened with gun",
+      "en": "Two men charged as Spurs' Udogie allegedly threatened with gun",
+      "text_for_match": "Two men charged as Spurs' Udogie allegedly threatened with gun A football agent is one of two men to be charged by police after Tottenham defender Destiny Udogie is allegedly threatened with an imitation gun. A football agent is one of two men to be charged by police after Tottenham defender Destiny Udogie is allegedly threatened with an imitation gun. ",
+      "score_detail": {
+        "fresh": 0.4782957613215388,
+        "trust": 1,
+        "relevance": 0
+      },
+      "score": 0.587
     },
     {
       "id": "https://bbc.co.uk/sport/football/articles/ck9870ey46d1o?at_medium=RSS&at_campaign=rss",
@@ -1824,11 +1951,11 @@
       "en": "Sutton's predictions v Mr Blobby & The Wild Things",
       "text_for_match": "Sutton's predictions v Mr Blobby & The Wild Things BBC Sport football expert Chris Sutton takes on Mr Blobby and rock band The Wild Things, plus the BBC readers and AI, with his predictions for this weekend's Premier League fixtures. BBC Sport football expert Chris Sutton takes on Mr Blobby and rock band The Wild Things, plus the BBC readers and AI, with his predictions for this weekend's Premier League fixtures.",
       "score_detail": {
-        "fresh": 0.48434690479531534,
+        "fresh": 0.47003241694359515,
         "trust": 1,
         "relevance": 0
       },
-      "score": 0.591
+      "score": 0.582
     },
     {
       "id": "https://bbc.co.uk/sport/football/videos/c9j3kkzvem4eo?at_medium=RSS&at_campaign=rss",
@@ -1842,11 +1969,11 @@
       "en": "Jaissle on Newcastle's new stadium plans",
       "text_for_match": "Jaissle on Newcastle's new stadium plans Matthias Jaissle talks about Newcastle's plans to build a new stadium rather than redevelop St James' Park. Matthias Jaissle talks about Newcastle's plans to build a new stadium rather than redevelop St James' Park.",
       "score_detail": {
-        "fresh": 0.48258471935942193,
+        "fresh": 0.468322311497818,
         "trust": 1,
         "relevance": 0
       },
-      "score": 0.59
+      "score": 0.581
     },
     {
       "id": "https://bbc.co.uk/sport/football/articles/c1kx39230dzo?at_medium=RSS&at_campaign=rss",
@@ -1860,11 +1987,11 @@
       "en": "When is the EFL Cup semi-final draw?",
       "text_for_match": "When is the EFL Cup semi-final draw? The semi-final draw for this season's EFL Cup will take place later this week The semi-final draw for this season's EFL Cup will take place later this week",
       "score_detail": {
-        "fresh": 0.48043307491085846,
+        "fresh": 0.46623425719098,
         "trust": 1,
         "relevance": 0
       },
-      "score": 0.588
+      "score": 0.58
     },
     {
       "id": "https://bbc.co.uk/sport/football/articles/cmn0d6wep3eko?at_medium=RSS&at_campaign=rss",
@@ -1878,11 +2005,11 @@
       "en": "Fan protests, relegation fears - Lazio are Serie A's surprise leaders",
       "text_for_match": "Fan protests, relegation fears - Lazio are Serie A's surprise leaders With fans boycotting their home matches and the team suffering a humiliating cup exit, Lazio were a team in crisis. Now they are top of Serie A and aiming for their first title since 2000. With fans boycotting their home matches and the team suffering a humiliating cup exit, Lazio were a team in crisis. Now they are top of Serie A and aiming for their first title since 2000.",
       "score_detail": {
-        "fresh": 0.4792230687578623,
+        "fresh": 0.46506001180822104,
         "trust": 1,
         "relevance": 0
       },
-      "score": 0.588
+      "score": 0.579
     },
     {
       "id": "https://bbc.co.uk/sport/football/videos/cm2d99rgx2d5o?at_medium=RSS&at_campaign=rss",
@@ -1896,11 +2023,11 @@
       "en": "Darts fever has hit Chelsea...",
       "text_for_match": "Darts fever has hit Chelsea... Chelsea head coach Xabi Alonso blames the darts after being interrupted by noise being made in the next room during his press conference. Chelsea head coach Xabi Alonso blames the darts after being interrupted by noise being made in the next room during his press conference.",
       "score_detail": {
-        "fresh": 0.47652920724505954,
+        "fresh": 0.46244576523156733,
         "trust": 1,
         "relevance": 0
       },
-      "score": 0.586
+      "score": 0.577
     },
     {
       "id": "https://bbc.co.uk/sport/football/articles/cmwy88532gvgo?at_medium=RSS&at_campaign=rss",
@@ -1914,11 +2041,11 @@
       "en": "Pick of the stats: Norwich City v Wolves",
       "text_for_match": "Pick of the stats: Norwich City v Wolves The key stats before Norwich City's clash with Wolves in the Championship on Saturday. The key stats before Norwich City's clash with Wolves in the Championship on Saturday.",
       "score_detail": {
-        "fresh": 0.46387172405459626,
+        "fresh": 0.4501623638976607,
         "trust": 1,
         "relevance": 0
       },
-      "score": 0.578
+      "score": 0.57
     },
     {
       "id": "https://bbc.co.uk/sport/football/videos/cr0qjjlw74lwo?at_medium=RSS&at_campaign=rss",
@@ -1932,11 +2059,11 @@
       "en": "Could we see Liverpool play Everton next year... in South America?",
       "text_for_match": "Could we see Liverpool play Everton next year... in South America? Everton could face Liverpool in the Copa Libertadores, but not the ones you think... Everton could face Liverpool in the Copa Libertadores, but not the ones you think...",
       "score_detail": {
-        "fresh": 0.4633163235694931,
+        "fresh": 0.4496233778325075,
         "trust": 1,
         "relevance": 0
       },
-      "score": 0.578
+      "score": 0.57
     },
     {
       "id": "https://bbc.co.uk/sport/football/articles/cqevrr0mgnj7o?at_medium=RSS&at_campaign=rss",
@@ -1950,11 +2077,11 @@
       "en": "Fletcher has 'lot of potential' despite lack of Man Utd minutes",
       "text_for_match": "Fletcher has 'lot of potential' despite lack of Man Utd minutes Tyler Fletcher has potential but must keep pushing to impress new manager Mauricio Pochettino after a frustrating few months since travelling with Scotland to the World Cup, Manchester United Under-21 coach Adam Lawrence has stated. Tyler Fletcher has potential but must keep pushing to impress new manager Mauricio Pochettino after a frustrating few months since travelling with Scotland to the World Cup, Manchester United Under-21 coach Adam Lawrence has stated.",
       "score_detail": {
-        "fresh": 0.4592259926957476,
+        "fresh": 0.44565393343707355,
         "trust": 1,
         "relevance": 0
       },
-      "score": 0.576
+      "score": 0.567
     },
     {
       "id": "https://bbc.co.uk/sport/football/articles/c6wy99qddqqeo?at_medium=RSS&at_campaign=rss",
@@ -1968,11 +2095,11 @@
       "en": "Pick of the stats: Burnley v Stoke City",
       "text_for_match": "Pick of the stats: Burnley v Stoke City The key stats before Burnley's clash with Stoke City in the Championship on Saturday. The key stats before Burnley's clash with Stoke City in the Championship on Saturday.",
       "score_detail": {
-        "fresh": 0.45749525224100934,
+        "fresh": 0.44397434364102334,
         "trust": 1,
         "relevance": 0
       },
-      "score": 0.574
+      "score": 0.566
     },
     {
       "id": "https://bbc.co.uk/sport/football/articles/cq1k99v1edj1o?at_medium=RSS&at_campaign=rss",
@@ -1986,11 +2113,11 @@
       "en": "Peixoto challenges 'joyful' Lopez to get even better",
       "text_for_match": "Peixoto challenges 'joyful' Lopez to get even better BBC Radio WM's Mike Taylor analyses Fer Lopez's positive character and Cesar Peixoto's challenge for him to improve further. BBC Radio WM's Mike Taylor analyses Fer Lopez's positive character and Cesar Peixoto's challenge for him to improve further.",
       "score_detail": {
-        "fresh": 0.4572604150936816,
+        "fresh": 0.44374644691895543,
         "trust": 1,
         "relevance": 0
       },
-      "score": 0.574
+      "score": 0.566
     },
     {
       "id": "https://bbc.co.uk/sport/football/articles/c3wy00x4527lo?at_medium=RSS&at_campaign=rss",
@@ -2004,11 +2131,11 @@
       "en": "Pick of the stats: Birmingham City v West Ham United",
       "text_for_match": "Pick of the stats: Birmingham City v West Ham United BBC Sport highlights some of the key stats and facts for the Championship match between Birmingham City and West Ham United. BBC Sport highlights some of the key stats and facts for the Championship match between Birmingham City and West Ham United.",
       "score_detail": {
-        "fresh": 0.45650535115731117,
+        "fresh": 0.44301369829716103,
         "trust": 1,
         "relevance": 0
       },
-      "score": 0.574
+      "score": 0.566
     },
     {
       "id": "https://bbc.co.uk/sport/football/articles/cm20qyn31l4zo?at_medium=RSS&at_campaign=rss",
@@ -2022,11 +2149,11 @@
       "en": "Will Sheikh Mansour be forced to sell Man City?",
       "text_for_match": "Will Sheikh Mansour be forced to sell Man City? One name was conspicuous by its absence in the so-called 'circle of trust' for Manchester City's financial wrong-doing - that of owner Sheikh Mansour. Could the IFR still force a sale? One name was conspicuous by its absence in the so-called 'circle of trust' for Manchester City's financial wrong-doing - that of owner Sheikh Mansour. Could the IFR still force a sale?",
       "score_detail": {
-        "fresh": 0.44990397424895245,
+        "fresh": 0.4366074198370917,
         "trust": 1,
         "relevance": 0
       },
-      "score": 0.57
+      "score": 0.562
     },
     {
       "id": "https://bbc.co.uk/sport/football/videos/cw62ppr0dyr1o?at_medium=RSS&at_campaign=rss",
@@ -2040,11 +2167,11 @@
       "en": "'It's the right move!' - Newcastle fans react to new stadium plans",
       "text_for_match": "'It's the right move!' - Newcastle fans react to new stadium plans Newcastle United have announced that building a new stadium is the club's \"preferred direction\" for the future. Newcastle United have announced that building a new stadium is the club's \"preferred direction\" for the future.",
       "score_detail": {
-        "fresh": 0.4495948776775263,
+        "fresh": 0.4363074583691893,
         "trust": 1,
         "relevance": 0
       },
-      "score": 0.57
+      "score": 0.562
     },
     {
       "id": "https://bbc.co.uk/sport/football/videos/c3qj557ez5ejo?at_medium=RSS&at_campaign=rss",
@@ -2058,11 +2185,11 @@
       "en": "Bournemouth fan voices concerns over squad depth",
       "text_for_match": "Bournemouth fan voices concerns over squad depth Bournemouth fan Henry Chung voices concerns over squad depth following his side's 4-2 defeat at Liverpool in the Carabao Cup. Bournemouth fan Henry Chung voices concerns over squad depth following his side's 4-2 defeat at Liverpool in the Carabao Cup.",
       "score_detail": {
-        "fresh": 0.448297071201074,
+        "fresh": 0.43504800753175754,
         "trust": 1,
         "relevance": 0
       },
-      "score": 0.569
+      "score": 0.561
     },
     {
       "id": "https://bbc.co.uk/sport/football/videos/cmy49xp21wk7o?at_medium=RSS&at_campaign=rss",
@@ -2076,11 +2203,11 @@
       "en": "Liverpool fan wants more from Anfield crowd",
       "text_for_match": "Liverpool fan wants more from Anfield crowd Liverpool fan Nahyan Chowdhury insists it is not up to Andoni Iraola to restore the atmosphere at Anfield, arguing that supporters have to bring the noise themselves. Liverpool fan Nahyan Chowdhury insists it is not up to Andoni Iraola to restore the atmosphere at Anfield, arguing that supporters have to bring the noise themselves.",
       "score_detail": {
-        "fresh": 0.4475388558899967,
+        "fresh": 0.43431220067163134,
         "trust": 1,
         "relevance": 0
       },
-      "score": 0.569
+      "score": 0.561
     },
     {
       "id": "https://bbc.co.uk/sport/football/videos/c37022nzq7w7o?at_medium=RSS&at_campaign=rss",
@@ -2094,11 +2221,11 @@
       "en": "Sunderland fan outlines 'massive, massive worry'",
       "text_for_match": "Sunderland fan outlines 'massive, massive worry' Sunderland fan Eleanor McCabe's optimism has taken a hit after defeat to Crystal Palace in the Carabao Cup quarter-finals Sunderland fan Eleanor McCabe's optimism has taken a hit after defeat to Crystal Palace in the Carabao Cup quarter-finals",
       "score_detail": {
-        "fresh": 0.44510165280985764,
+        "fresh": 0.4319470271916351,
         "trust": 1,
         "relevance": 0
       },
-      "score": 0.567
+      "score": 0.559
     },
     {
       "id": "https://bbc.co.uk/sport/football/articles/cqvg2jnmw42no?at_medium=RSS&at_campaign=rss",
@@ -2112,11 +2239,11 @@
       "en": "The evolution of Arsenal - what is the next step for Arteta?",
       "text_for_match": "The evolution of Arsenal - what is the next step for Arteta? Arsenal are six points clear in the Premier League, but what is the next phase of Mikel Arteta's tactical evolution? Arsenal are six points clear in the Premier League, but what is the next phase of Mikel Arteta's tactical evolution?",
       "score_detail": {
-        "fresh": 0.4446947626418229,
+        "fresh": 0.43155216233915344,
         "trust": 1,
         "relevance": 0
       },
-      "score": 0.567
+      "score": 0.559
     },
     {
       "id": "https://bbc.co.uk/sport/football/videos/cqn8330j09v3o?at_medium=RSS&at_campaign=rss",
@@ -2130,11 +2257,11 @@
       "en": "'We couldn't win the League Cup... could we?' - Palace fan",
       "text_for_match": "'We couldn't win the League Cup... could we?' - Palace fan Crystal Palace fan Ollie Thomas is hoping the club may have turned a corner after progressing through to the Carabao Cup semi-finals for the first time since 2012 Crystal Palace fan Ollie Thomas is hoping the club may have turned a corner after progressing through to the Carabao Cup semi-finals for the first time since 2012",
       "score_detail": {
-        "fresh": 0.4415687098465104,
+        "fresh": 0.428518497549874,
         "trust": 1,
         "relevance": 0
       },
-      "score": 0.565
+      "score": 0.557
     },
     {
       "id": "https://bbc.co.uk/news/articles/cw772pp7xk0lo?at_medium=RSS&at_campaign=rss",
@@ -2148,11 +2275,11 @@
       "en": "Pub scoreboard shows which away fans drink the most",
       "text_for_match": "Pub scoreboard shows which away fans drink the most An Ipswich pub's pints leaderboard of Premier League football supporters goes viral on social media. An Ipswich pub's pints leaderboard of Premier League football supporters goes viral on social media.",
       "score_detail": {
-        "fresh": 0.4377967975077137,
+        "fresh": 0.42485806108264146,
         "trust": 1,
         "relevance": 0
       },
-      "score": 0.563
+      "score": 0.555
     },
     {
       "id": "https://bbc.co.uk/sport/articles/cm93rvwpg4r4o?at_medium=RSS&at_campaign=rss",
@@ -2166,11 +2293,11 @@
       "en": "'We moved our Christmas do' - now Cod Army aim to spoil Everton's party",
       "text_for_match": "'We moved our Christmas do' - now Cod Army aim to spoil Everton's party Fleetwood have never reached the Carabao Cup quarter-finals before. Fleetwood have never reached the Carabao Cup quarter-finals before.",
       "score_detail": {
-        "fresh": 0.43487736612750993,
+        "fresh": 0.4220249111767531,
         "trust": 1,
         "relevance": 0
       },
-      "score": 0.561
+      "score": 0.553
     },
     {
       "id": "https://bbc.co.uk/sport/football/articles/cqn4e9kmmd7ro?at_medium=RSS&at_campaign=rss",
@@ -2186,11 +2313,11 @@
       "en": "Arsenal won title despite most injuries in Europe",
       "text_for_match": "Arsenal won title despite most injuries in Europe Arsenal won the Premier League title last season despite having more injuries than any other team in Europe's top-five leagues. Arsenal won the Premier League title last season despite having more injuries than any other team in Europe's top-five leagues.",
       "score_detail": {
-        "fresh": 0.3749535852900432,
+        "fresh": 0.36387213005939306,
         "trust": 1,
         "relevance": 0.3333333333333333
       },
-      "score": 0.558
+      "score": 0.552
     },
     {
       "id": "https://bbc.co.uk/sport/football/videos/cjp3vgr33zxzo?at_medium=RSS&at_campaign=rss",
@@ -2206,11 +2333,11 @@
       "en": "'Tuchel, are you watching?' Bees fan hails Lewis-Potter",
       "text_for_match": "'Tuchel, are you watching?' Bees fan hails Lewis-Potter Brentford fan Michael Johnston believes Keane Lewis-Potter deserves an England call-up after his impressive form this season. Brentford fan Michael Johnston believes Keane Lewis-Potter deserves an England call-up after his impressive form this season.",
       "score_detail": {
-        "fresh": 0.36810041192448123,
+        "fresh": 0.3572214967863059,
         "trust": 1,
         "relevance": 0.3333333333333333
       },
-      "score": 0.554
+      "score": 0.548
     },
     {
       "id": "https://bbc.co.uk/sport/football/articles/crx2034dl975o?at_medium=RSS&at_campaign=rss",
@@ -2226,11 +2353,11 @@
       "en": "Cherries hope for seventh time lucky in quarter-finals",
       "text_for_match": "Cherries hope for seventh time lucky in quarter-finals As Bournemouth prepare for their seventh quarter-final in a major cup competition, BBC Sport looks back at their six previous appearances. As Bournemouth prepare for their seventh quarter-final in a major cup competition, BBC Sport looks back at their six previous appearances.",
       "score_detail": {
-        "fresh": 0.36535057121155057,
+        "fresh": 0.3545529254302962,
         "trust": 1,
         "relevance": 0.3333333333333333
       },
-      "score": 0.553
+      "score": 0.546
     },
     {
       "id": "https://bbc.co.uk/sport/football/articles/c8p3vv946kdvo?at_medium=RSS&at_campaign=rss",
@@ -2244,11 +2371,11 @@
       "en": "Why Arsenal & Man City enter play-offs without fear",
       "text_for_match": "Why Arsenal & Man City enter play-offs without fear Manchester City and Arsenal will have expected better campaigns in the Women's Champions League, but they will go into the knockout play-offs confident of progressing further. Manchester City and Arsenal will have expected better campaigns in the Women's Champions League, but they will go into the knockout play-offs confident of progressing further.",
       "score_detail": {
-        "fresh": 0.4102588766841211,
+        "fresh": 0.3981340016240916,
         "trust": 1,
         "relevance": 0
       },
-      "score": 0.546
+      "score": 0.539
     },
     {
       "id": "https://bbc.co.uk/sport/videos/cw62pp4q7lrmo?at_medium=RSS&at_campaign=rss",
@@ -2262,11 +2389,11 @@
       "en": "Newcastle United announce plan to build new stadium",
       "text_for_match": "Newcastle United announce plan to build new stadium Newcastle United announce plan to build new stadium Newcastle United announce plan to build new stadium",
       "score_detail": {
-        "fresh": 0.3970466351260786,
+        "fresh": 0.38531223736528264,
         "trust": 1,
         "relevance": 0
       },
-      "score": 0.538
+      "score": 0.531
     },
     {
       "id": "https://bbc.co.uk/sport/football/articles/ck792pyq3z9po?at_medium=RSS&at_campaign=rss",
@@ -2280,11 +2407,11 @@
       "en": "'Nonsense' - clubs frustrated by potential Man City January transfers",
       "text_for_match": "'Nonsense' - clubs frustrated by potential Man City January transfers Other Premier League clubs express frustration that Manchester City will be able to do business in this January transfer window. Other Premier League clubs express frustration that Manchester City will be able to do business in this January transfer window.",
       "score_detail": {
-        "fresh": 0.39003364872394153,
+        "fresh": 0.37850651420290976,
         "trust": 1,
         "relevance": 0
       },
-      "score": 0.534
+      "score": 0.527
     },
     {
       "id": "https://bbc.co.uk/news/videos/ckd61d6q6wd0o?at_medium=RSS&at_campaign=rss",
@@ -2298,11 +2425,11 @@
       "en": "Unpicking Newcastle United's new stadium dream",
       "text_for_match": "Unpicking Newcastle United's new stadium dream BBC Radio Newcastle's Matthew Raisbeck explains the club's vague plans for a new stadium. BBC Radio Newcastle's Matthew Raisbeck explains the club's vague plans for a new stadium.",
       "score_detail": {
-        "fresh": 0.38850445826298957,
+        "fresh": 0.3770225177507552,
         "trust": 1,
         "relevance": 0
       },
-      "score": 0.533
+      "score": 0.526
     },
     {
       "id": "https://bbc.co.uk/sport/football/videos/cwkgmjmk5mrdo?at_medium=RSS&at_campaign=rss",
@@ -2316,11 +2443,11 @@
       "en": "Why Man City can still play in Europe next season",
       "text_for_match": "Why Man City can still play in Europe next season BBC Sport's Sam Harris explains why Manchester City could still play European football next season, even if they get relegated. BBC Sport's Sam Harris explains why Manchester City could still play European football next season, even if they get relegated.",
       "score_detail": {
-        "fresh": 0.38499428191510005,
+        "fresh": 0.373616081875225,
         "trust": 1,
         "relevance": 0
       },
-      "score": 0.531
+      "score": 0.524
     },
     {
       "id": "https://bbc.co.uk/news/articles/cmde188x87kko?at_medium=RSS&at_campaign=rss",
@@ -2334,11 +2461,11 @@
       "en": "Liverpool FC issues warning to fans after data breach",
       "text_for_match": "Liverpool FC issues warning to fans after data breach Liverpool FC fans and Wimbledon tennis customers are warned to be vigilant after data breaches. Liverpool FC fans and Wimbledon tennis customers are warned to be vigilant after data breaches.",
       "score_detail": {
-        "fresh": 0.38102845644266303,
+        "fresh": 0.36976746322291054,
         "trust": 1,
         "relevance": 0
       },
-      "score": 0.529
+      "score": 0.522
     },
     {
       "id": "https://bbc.co.uk/sport/football/videos/c9y7rlzy45ymo?at_medium=RSS&at_campaign=rss",
@@ -2352,47 +2479,11 @@
       "en": "Newcastle confirm plan to leave St James' Park",
       "text_for_match": "Newcastle confirm plan to leave St James' Park Newcastle United have announced plans to leave St James' Park and build a new 66,000-capacity stadium in the city in the early 2030s. Newcastle United have announced plans to leave St James' Park and build a new 66,000-capacity stadium in the city in the early 2030s.",
       "score_detail": {
-        "fresh": 0.37069941209537405,
+        "fresh": 0.3597436855726217,
         "trust": 1,
         "relevance": 0
       },
-      "score": 0.522
-    },
-    {
-      "id": "https://bbc.co.uk/news/articles/cqj6lj7221kdo?at_medium=RSS&at_campaign=rss",
-      "ts": 1797428066000,
-      "url": "https://bbc.co.uk/news/articles/cqj6lj7221kdo?at_medium=RSS&at_campaign=rss",
-      "domain": "bbc.co.uk",
-      "trust": "bbc",
-      "tags": [],
-      "players": [],
-      "ja": "Girl, 6, says filming with Grealish was 'amazing'",
-      "en": "Girl, 6, says filming with Grealish was 'amazing'",
-      "text_for_match": "Girl, 6, says filming with Grealish was 'amazing' The Everton player visited Holly Barnes, 6, at Alder Hey Children's Hospital for Christmas. The Everton player visited Holly Barnes, 6, at Alder Hey Children's Hospital for Christmas. ",
-      "score_detail": {
-        "fresh": 0.3698320351358327,
-        "trust": 1,
-        "relevance": 0
-      },
-      "score": 0.522
-    },
-    {
-      "id": "https://bbc.co.uk/sport/football/articles/c6lyw05nr03eo?at_medium=RSS&at_campaign=rss",
-      "ts": 1797427547000,
-      "url": "https://bbc.co.uk/sport/football/articles/c6lyw05nr03eo?at_medium=RSS&at_campaign=rss",
-      "domain": "bbc.co.uk",
-      "trust": "bbc",
-      "tags": [],
-      "players": [],
-      "ja": "Man City will still qualify for Europe if they win EFL Cup",
-      "en": "Man City will still qualify for Europe if they win EFL Cup",
-      "text_for_match": "Man City will still qualify for Europe if they win EFL Cup Manchester City will qualify for Europe if they win the EFL Cup - even though they have been found guilty of breaching financial rules. Manchester City will qualify for Europe if they win the EFL Cup - even though they have been found guilty of breaching financial rules. ",
-      "score_detail": {
-        "fresh": 0.36931910170494037,
-        "trust": 1,
-        "relevance": 0
-      },
-      "score": 0.522
+      "score": 0.516
     },
     {
       "id": "https://bbc.co.uk/sport/football/articles/cmz6q50np066o?at_medium=RSS&at_campaign=rss",
@@ -2408,83 +2499,47 @@
       "en": "Prince William criticises football finance regulations",
       "text_for_match": "Prince William criticises football finance regulations The Prince of Wales criticises football's financial regulations, saying they are \"not fit for purpose\" for all clubs. The Prince of Wales criticises football's financial regulations, saying they are \"not fit for purpose\" for all clubs.",
       "score_detail": {
-        "fresh": 0.3140575926069714,
+        "fresh": 0.30477587004489004,
         "trust": 1,
         "relevance": 0.3333333333333333
       },
-      "score": 0.522
+      "score": 0.516
     },
     {
-      "id": "https://bbc.co.uk/sport/football/articles/cjqlqnxe06xlo?at_medium=RSS&at_campaign=rss",
-      "ts": 1797426209000,
-      "url": "https://bbc.co.uk/sport/football/articles/cjqlqnxe06xlo?at_medium=RSS&at_campaign=rss",
+      "id": "https://bbc.co.uk/news/articles/cqj6lj7221kdo?at_medium=RSS&at_campaign=rss",
+      "ts": 1797428066000,
+      "url": "https://bbc.co.uk/news/articles/cqj6lj7221kdo?at_medium=RSS&at_campaign=rss",
       "domain": "bbc.co.uk",
       "trust": "bbc",
       "tags": [],
       "players": [],
-      "ja": "Newcastle United announce plan to build new stadium",
-      "en": "Newcastle United announce plan to build new stadium",
-      "text_for_match": "Newcastle United announce plan to build new stadium Newcastle United announce that building a new stadium is the club's \"preferred direction\" for the future. Newcastle United announce that building a new stadium is the club's \"preferred direction\" for the future.",
+      "ja": "Girl, 6, says filming with Grealish was 'amazing'",
+      "en": "Girl, 6, says filming with Grealish was 'amazing'",
+      "text_for_match": "Girl, 6, says filming with Grealish was 'amazing' The Everton player visited Holly Barnes, 6, at Alder Hey Children's Hospital for Christmas. The Everton player visited Holly Barnes, 6, at Alder Hey Children's Hospital for Christmas. ",
       "score_detail": {
-        "fresh": 0.3680000202472581,
+        "fresh": 0.35890194324979896,
         "trust": 1,
         "relevance": 0
       },
-      "score": 0.521
+      "score": 0.515
     },
     {
-      "id": "https://bbc.co.uk/sport/football/articles/c3dx1w7djjk2o?at_medium=RSS&at_campaign=rss",
-      "ts": 1797423496000,
-      "url": "https://bbc.co.uk/sport/football/articles/c3dx1w7djjk2o?at_medium=RSS&at_campaign=rss",
+      "id": "https://bbc.co.uk/sport/football/articles/c6lyw05nr03eo?at_medium=RSS&at_campaign=rss",
+      "ts": 1797427547000,
+      "url": "https://bbc.co.uk/sport/football/articles/c6lyw05nr03eo?at_medium=RSS&at_campaign=rss",
       "domain": "bbc.co.uk",
       "trust": "bbc",
       "tags": [],
       "players": [],
-      "ja": "'It still feels like the beginning'",
-      "en": "'It still feels like the beginning'",
-      "text_for_match": "'It still feels like the beginning' Defender Jurrien Timber sign a new long-term contract with Arsenal until 2031. Defender Jurrien Timber sign a new long-term contract with Arsenal until 2031.",
+      "ja": "Man City will still qualify for Europe if they win EFL Cup",
+      "en": "Man City will still qualify for Europe if they win EFL Cup",
+      "text_for_match": "Man City will still qualify for Europe if they win EFL Cup Manchester City will qualify for Europe if they win the EFL Cup - even though they have been found guilty of breaching financial rules. Manchester City will qualify for Europe if they win the EFL Cup - even though they have been found guilty of breaching financial rules. ",
       "score_detail": {
-        "fresh": 0.3653398242287927,
+        "fresh": 0.35840416915881895,
         "trust": 1,
         "relevance": 0
       },
-      "score": 0.519
-    },
-    {
-      "id": "https://bbc.co.uk/news/articles/c6vg2xq21nkxo?at_medium=RSS&at_campaign=rss",
-      "ts": 1797422917000,
-      "url": "https://bbc.co.uk/news/articles/c6vg2xq21nkxo?at_medium=RSS&at_campaign=rss",
-      "domain": "bbc.co.uk",
-      "trust": "bbc",
-      "tags": [],
-      "players": [],
-      "ja": "Everton to stage gigs at Hill Dickinson Stadium",
-      "en": "Everton to stage gigs at Hill Dickinson Stadium",
-      "text_for_match": "Everton to stage gigs at Hill Dickinson Stadium Stadium shows and summer concerts are part of plans revealed by Everton FC. Stadium shows and summer concerts are part of plans revealed by Everton FC.",
-      "score_detail": {
-        "fresh": 0.36477458816080377,
-        "trust": 1,
-        "relevance": 0
-      },
-      "score": 0.519
-    },
-    {
-      "id": "https://bbc.co.uk/sport/football/videos/ckj05l3m034zo?at_medium=RSS&at_campaign=rss",
-      "ts": 1797422437000,
-      "url": "https://bbc.co.uk/sport/football/videos/ckj05l3m034zo?at_medium=RSS&at_campaign=rss",
-      "domain": "bbc.co.uk",
-      "trust": "bbc",
-      "tags": [],
-      "players": [],
-      "ja": "Newcastle fan praises Jaissle's tactical tweak in Ipswich win",
-      "en": "Newcastle fan praises Jaissle's tactical tweak in Ipswich win",
-      "text_for_match": "Newcastle fan praises Jaissle's tactical tweak in Ipswich win Newcastle fan Raul Kohli praises Matthias Jaissle's tactical tweak in the Ipswich win. Newcastle fan Raul Kohli praises Matthias Jaissle's tactical tweak in the Ipswich win.\n",
-      "score_detail": {
-        "fresh": 0.3643066617317535,
-        "trust": 1,
-        "relevance": 0
-      },
-      "score": 0.519
+      "score": 0.515
     },
     {
       "id": "https://bbc.co.uk/sport/football/videos/c98r7440xzgyo?at_medium=RSS&at_campaign=rss",
@@ -2500,67 +2555,83 @@
       "en": "Hull punish Spurs' early errors to extend unbeaten run",
       "text_for_match": "Hull punish Spurs' early errors to extend unbeaten run Hull climb to sixth in the Premier League after capitalising on two first-half errors to beat Tottenham 2-0, extending their unbeaten run to five matches. Goalkeeper Antonin Kinsky's 10th-minute own goal was followed by an Oli McBurnie penalty after a Mohammed Kudus handball. Hull climb to sixth in the Premier League after capitalising on two first-half errors to beat Tottenham 2-0, extending their unbeaten run to five matches. Goalkeeper Antonin Kinsky's 10th-minute own goal was followed by an Oli McBurnie penalty after a Mohammed Kudus handball. \n\n\n",
       "score_detail": {
-        "fresh": 0.25400557580012084,
+        "fresh": 0.24649864287030984,
         "trust": 1,
         "relevance": 0.6666666666666666
       },
-      "score": 0.519
+      "score": 0.515
     },
     {
-      "id": "https://bbc.co.uk/sport/football/articles/cmvg2643w43do?at_medium=RSS&at_campaign=rss",
-      "ts": 1797420848000,
-      "url": "https://bbc.co.uk/sport/football/articles/cmvg2643w43do?at_medium=RSS&at_campaign=rss",
+      "id": "https://bbc.co.uk/sport/football/articles/cjqlqnxe06xlo?at_medium=RSS&at_campaign=rss",
+      "ts": 1797426209000,
+      "url": "https://bbc.co.uk/sport/football/articles/cjqlqnxe06xlo?at_medium=RSS&at_campaign=rss",
       "domain": "bbc.co.uk",
       "trust": "bbc",
       "tags": [],
       "players": [],
-      "ja": "Van Dijk challenge on Welbeck should have been penalty - panel",
-      "en": "Van Dijk challenge on Welbeck should have been penalty - panel",
-      "text_for_match": "Van Dijk challenge on Welbeck should have been penalty - panel Chelsea should have been awarded a spot-kick on VAR review in their 3-0 victory over Liverpool, the KMI Panel has ruled. Chelsea should have been awarded a spot-kick on VAR review in their 3-0 victory over Liverpool, the KMI Panel has ruled.",
+      "ja": "Newcastle United announce plan to build new stadium",
+      "en": "Newcastle United announce plan to build new stadium",
+      "text_for_match": "Newcastle United announce plan to build new stadium Newcastle United announce that building a new stadium is the club's \"preferred direction\" for the future. Newcastle United announce that building a new stadium is the club's \"preferred direction\" for the future.",
       "score_detail": {
-        "fresh": 0.3627619086037046,
+        "fresh": 0.35712407210531977,
         "trust": 1,
         "relevance": 0
       },
-      "score": 0.518
+      "score": 0.514
     },
     {
-      "id": "https://bbc.co.uk/sport/football/articles/cw987z99nqedo?at_medium=RSS&at_campaign=rss",
-      "ts": 1797356377000,
-      "url": "https://bbc.co.uk/sport/football/articles/cw987z99nqedo?at_medium=RSS&at_campaign=rss",
-      "domain": "bbc.co.uk",
-      "trust": "bbc",
-      "tags": [
-        "好調"
-      ],
-      "players": [],
-      "ja": "VAR right not to intervene in Forest goal at Sunderland - Webb ",
-      "en": "VAR right not to intervene in Forest goal at Sunderland - Webb ",
-      "text_for_match": "VAR right not to intervene in Forest goal at Sunderland - Webb  Howard Webb says Liam Delap's goal for Nottingham Forest at Sunderland was allowed to stand because it was a \"really subjective\" offside call. Howard Webb says Liam Delap's goal for Nottingham Forest at Sunderland was allowed to stand because it was a \"really subjective\" offside call.",
-      "score_detail": {
-        "fresh": 0.30531368687376575,
-        "trust": 1,
-        "relevance": 0.3333333333333333
-      },
-      "score": 0.517
-    },
-    {
-      "id": "https://bbc.co.uk/sport/football/videos/cwzr5dx02j6ko?at_medium=RSS&at_campaign=rss",
-      "ts": 1797417601000,
-      "url": "https://bbc.co.uk/sport/football/videos/cwzr5dx02j6ko?at_medium=RSS&at_campaign=rss",
+      "id": "https://bbc.co.uk/sport/football/articles/c3dx1w7djjk2o?at_medium=RSS&at_campaign=rss",
+      "ts": 1797423496000,
+      "url": "https://bbc.co.uk/sport/football/articles/c3dx1w7djjk2o?at_medium=RSS&at_campaign=rss",
       "domain": "bbc.co.uk",
       "trust": "bbc",
       "tags": [],
       "players": [],
-      "ja": "'Arbeloa's next two games are going to define him'",
-      "en": "'Arbeloa's next two games are going to define him'",
-      "text_for_match": "'Arbeloa's next two games are going to define him' Fulham fan John Charles believes facing Leeds away and Brighton at home could prove 'make or break' for manager Alvaro Arbeloa. Fulham fan John Charles believes facing Leeds away and Brighton at home could prove 'make or break' for manager Alvaro Arbeloa.",
+      "ja": "'It still feels like the beginning'",
+      "en": "'It still feels like the beginning'",
+      "text_for_match": "'It still feels like the beginning' Defender Jurrien Timber sign a new long-term contract with Arsenal until 2031. Defender Jurrien Timber sign a new long-term contract with Arsenal until 2031.",
       "score_detail": {
-        "fresh": 0.3596256613597114,
+        "fresh": 0.3545424960660729,
         "trust": 1,
         "relevance": 0
       },
-      "score": 0.516
+      "score": 0.513
+    },
+    {
+      "id": "https://bbc.co.uk/news/articles/c6vg2xq21nkxo?at_medium=RSS&at_campaign=rss",
+      "ts": 1797422917000,
+      "url": "https://bbc.co.uk/news/articles/c6vg2xq21nkxo?at_medium=RSS&at_campaign=rss",
+      "domain": "bbc.co.uk",
+      "trust": "bbc",
+      "tags": [],
+      "players": [],
+      "ja": "Everton to stage gigs at Hill Dickinson Stadium",
+      "en": "Everton to stage gigs at Hill Dickinson Stadium",
+      "text_for_match": "Everton to stage gigs at Hill Dickinson Stadium Stadium shows and summer concerts are part of plans revealed by Everton FC. Stadium shows and summer concerts are part of plans revealed by Everton FC.",
+      "score_detail": {
+        "fresh": 0.3539939651008698,
+        "trust": 1,
+        "relevance": 0
+      },
+      "score": 0.512
+    },
+    {
+      "id": "https://bbc.co.uk/sport/football/videos/ckj05l3m034zo?at_medium=RSS&at_campaign=rss",
+      "ts": 1797422437000,
+      "url": "https://bbc.co.uk/sport/football/videos/ckj05l3m034zo?at_medium=RSS&at_campaign=rss",
+      "domain": "bbc.co.uk",
+      "trust": "bbc",
+      "tags": [],
+      "players": [],
+      "ja": "Newcastle fan praises Jaissle's tactical tweak in Ipswich win",
+      "en": "Newcastle fan praises Jaissle's tactical tweak in Ipswich win",
+      "text_for_match": "Newcastle fan praises Jaissle's tactical tweak in Ipswich win Newcastle fan Raul Kohli praises Matthias Jaissle's tactical tweak in the Ipswich win. Newcastle fan Raul Kohli praises Matthias Jaissle's tactical tweak in the Ipswich win.\n",
+      "score_detail": {
+        "fresh": 0.35353986786556024,
+        "trust": 1,
+        "relevance": 0
+      },
+      "score": 0.512
     },
     {
       "id": "https://bbc.co.uk/news/articles/c5y4jzk4y338o?at_medium=RSS&at_campaign=rss",
@@ -2576,11 +2647,67 @@
       "en": "Club legend returns to open new sports facilities",
       "text_for_match": "Club legend returns to open new sports facilities Former Newcastle United striker Shola Ameobi returned to Walker to open new sports facilities. Former Newcastle United striker Shola Ameobi returned to Walker to open new sports facilities.",
       "score_detail": {
-        "fresh": 0.249485078347908,
+        "fresh": 0.24211174512777361,
         "trust": 1,
         "relevance": 0.6666666666666666
       },
-      "score": 0.516
+      "score": 0.512
+    },
+    {
+      "id": "https://bbc.co.uk/sport/football/articles/cmvg2643w43do?at_medium=RSS&at_campaign=rss",
+      "ts": 1797420848000,
+      "url": "https://bbc.co.uk/sport/football/articles/cmvg2643w43do?at_medium=RSS&at_campaign=rss",
+      "domain": "bbc.co.uk",
+      "trust": "bbc",
+      "tags": [],
+      "players": [],
+      "ja": "Van Dijk challenge on Welbeck should have been penalty - panel",
+      "en": "Van Dijk challenge on Welbeck should have been penalty - panel",
+      "text_for_match": "Van Dijk challenge on Welbeck should have been penalty - panel Chelsea should have been awarded a spot-kick on VAR review in their 3-0 victory over Liverpool, the KMI Panel has ruled. Chelsea should have been awarded a spot-kick on VAR review in their 3-0 victory over Liverpool, the KMI Panel has ruled.",
+      "score_detail": {
+        "fresh": 0.3520407686885667,
+        "trust": 1,
+        "relevance": 0
+      },
+      "score": 0.511
+    },
+    {
+      "id": "https://bbc.co.uk/sport/football/articles/cw987z99nqedo?at_medium=RSS&at_campaign=rss",
+      "ts": 1797356377000,
+      "url": "https://bbc.co.uk/sport/football/articles/cw987z99nqedo?at_medium=RSS&at_campaign=rss",
+      "domain": "bbc.co.uk",
+      "trust": "bbc",
+      "tags": [
+        "好調"
+      ],
+      "players": [],
+      "ja": "VAR right not to intervene in Forest goal at Sunderland - Webb ",
+      "en": "VAR right not to intervene in Forest goal at Sunderland - Webb ",
+      "text_for_match": "VAR right not to intervene in Forest goal at Sunderland - Webb  Howard Webb says Liam Delap's goal for Nottingham Forest at Sunderland was allowed to stand because it was a \"really subjective\" offside call. Howard Webb says Liam Delap's goal for Nottingham Forest at Sunderland was allowed to stand because it was a \"really subjective\" offside call.",
+      "score_detail": {
+        "fresh": 0.2962903834966846,
+        "trust": 1,
+        "relevance": 0.3333333333333333
+      },
+      "score": 0.511
+    },
+    {
+      "id": "https://bbc.co.uk/sport/football/videos/cwzr5dx02j6ko?at_medium=RSS&at_campaign=rss",
+      "ts": 1797417601000,
+      "url": "https://bbc.co.uk/sport/football/videos/cwzr5dx02j6ko?at_medium=RSS&at_campaign=rss",
+      "domain": "bbc.co.uk",
+      "trust": "bbc",
+      "tags": [],
+      "players": [],
+      "ja": "'Arbeloa's next two games are going to define him'",
+      "en": "'Arbeloa's next two games are going to define him'",
+      "text_for_match": "'Arbeloa's next two games are going to define him' Fulham fan John Charles believes facing Leeds away and Brighton at home could prove 'make or break' for manager Alvaro Arbeloa. Fulham fan John Charles believes facing Leeds away and Brighton at home could prove 'make or break' for manager Alvaro Arbeloa.",
+      "score_detail": {
+        "fresh": 0.34899721073943557,
+        "trust": 1,
+        "relevance": 0
+      },
+      "score": 0.509
     },
     {
       "id": "https://bbc.co.uk/sport/football/videos/cw1md4y59zrxo?at_medium=RSS&at_campaign=rss",
@@ -2594,29 +2721,11 @@
       "en": "Man City fan on Cherki's 'magnificent' display",
       "text_for_match": "Man City fan on Cherki's 'magnificent' display Man City: Fan praises Rayan Cherki after his performance against Bradford City in the Carabao Cup. Man City: Fan praises Rayan Cherki after his performance against Bradford City in the Carabao Cup.",
       "score_detail": {
-        "fresh": 0.35679502675298125,
+        "fresh": 0.3462502332889493,
         "trust": 1,
         "relevance": 0
       },
-      "score": 0.514
-    },
-    {
-      "id": "https://bbc.co.uk/sport/football/videos/c699ezlzemd3o?at_medium=RSS&at_campaign=rss",
-      "ts": 1797412938000,
-      "url": "https://bbc.co.uk/sport/football/videos/c699ezlzemd3o?at_medium=RSS&at_campaign=rss",
-      "domain": "bbc.co.uk",
-      "trust": "bbc",
-      "tags": [],
-      "players": [],
-      "ja": "'I love Rayan' - Maresca on Cherki's situation",
-      "en": "'I love Rayan' - Maresca on Cherki's situation",
-      "text_for_match": "'I love Rayan' - Maresca on Cherki's situation Enzo Maresca praises Rayan Cherki after he contributed to Manchester City's resounding 5-0 victory over League One Bradford City to reach the semi-finals of the Carabao Cup. Enzo Maresca praises Rayan Cherki after he contributed to Manchester City's resounding 5-0 victory over League One Bradford City to reach the semi-finals of the Carabao Cup.",
-      "score_detail": {
-        "fresh": 0.3551690823908942,
-        "trust": 1,
-        "relevance": 0
-      },
-      "score": 0.513
+      "score": 0.508
     },
     {
       "id": "https://bbc.co.uk/sport/football/articles/ck1wrvdwpz3po?at_medium=RSS&at_campaign=rss",
@@ -2632,11 +2741,29 @@
       "en": "What is sustainability in football and how can I work in it?",
       "text_for_match": "What is sustainability in football and how can I work in it? Find out more about football sustainability specialist Thom and how you, or someone you know, can follow in his footsteps. Find out more about football sustainability specialist Thom and how you, or someone you know, can follow in his footsteps.",
       "score_detail": {
-        "fresh": 0.29992979096967015,
+        "fresh": 0.2910656043573522,
         "trust": 1,
         "relevance": 0.3333333333333333
       },
-      "score": 0.513
+      "score": 0.508
+    },
+    {
+      "id": "https://bbc.co.uk/sport/football/videos/c699ezlzemd3o?at_medium=RSS&at_campaign=rss",
+      "ts": 1797412938000,
+      "url": "https://bbc.co.uk/sport/football/videos/c699ezlzemd3o?at_medium=RSS&at_campaign=rss",
+      "domain": "bbc.co.uk",
+      "trust": "bbc",
+      "tags": [],
+      "players": [],
+      "ja": "'I love Rayan' - Maresca on Cherki's situation",
+      "en": "'I love Rayan' - Maresca on Cherki's situation",
+      "text_for_match": "'I love Rayan' - Maresca on Cherki's situation Enzo Maresca praises Rayan Cherki after he contributed to Manchester City's resounding 5-0 victory over League One Bradford City to reach the semi-finals of the Carabao Cup. Enzo Maresca praises Rayan Cherki after he contributed to Manchester City's resounding 5-0 victory over League One Bradford City to reach the semi-finals of the Carabao Cup.",
+      "score_detail": {
+        "fresh": 0.3446723424203155,
+        "trust": 1,
+        "relevance": 0
+      },
+      "score": 0.507
     },
     {
       "id": "https://bbc.co.uk/sport/football/articles/cjr4gy66nn0eo?at_medium=RSS&at_campaign=rss",
@@ -2652,11 +2779,11 @@
       "en": "Is Man City appeal the beginning of the end or just the end of the beginning?",
       "text_for_match": "Is Man City appeal the beginning of the end or just the end of the beginning? It is the story that seemingly has no definitive end point - but when will we finally find out what is going to happen to Man City? It is the story that seemingly has no definitive end point - but when will we finally find out what is going to happen to Man City?",
       "score_detail": {
-        "fresh": 0.2970506472539495,
+        "fresh": 0.28827155144604044,
         "trust": 1,
         "relevance": 0.3333333333333333
       },
-      "score": 0.512
+      "score": 0.506
     },
     {
       "id": "https://bbc.co.uk/sport/football/videos/cqx2wv0md909o?at_medium=RSS&at_campaign=rss",
@@ -2672,11 +2799,11 @@
       "en": "West Ham fan urges club to trust their academy players",
       "text_for_match": "West Ham fan urges club to trust their academy players West Ham fan Josh Birdi believes his side should trust their academy players more, and picks out the prospects who have particularly caught his eye. West Ham fan Josh Birdi believes his side should trust their academy players more, and picks out the prospects who have particularly caught his eye.",
       "score_detail": {
-        "fresh": 0.2955712609743554,
+        "fresh": 0.2868358872522439,
         "trust": 1,
         "relevance": 0.3333333333333333
       },
-      "score": 0.511
+      "score": 0.505
     },
     {
       "id": "https://bbc.co.uk/sport/football/articles/cmg467vwdkp9o?at_medium=RSS&at_campaign=rss",
@@ -2690,11 +2817,11 @@
       "en": "How Man Utd youngsters can help first-team situation",
       "text_for_match": "How Man Utd youngsters can help first-team situation Manchester United U21s boss Adam Lawrence wants the club's youngsters to prove they are ready for a first-team chance. Manchester United U21s boss Adam Lawrence wants the club's youngsters to prove they are ready for a first-team chance.",
       "score_detail": {
-        "fresh": 0.35010517999782775,
+        "fresh": 0.33975809963809855,
         "trust": 1,
         "relevance": 0
       },
-      "score": 0.51
+      "score": 0.504
     },
     {
       "id": "https://bbc.co.uk/sport/football/articles/cqkg7v19w9jeo?at_medium=RSS&at_campaign=rss",
@@ -2708,11 +2835,11 @@
       "en": "From Man Utd exit to a 'good moment' - what Amorim did next",
       "text_for_match": "From Man Utd exit to a 'good moment' - what Amorim did next Almost a year after being sacked by Manchester United, BBC Sport looks at the challenge Ruben Amorim faces reviving the fortunes of AC Milan. Almost a year after being sacked by Manchester United, BBC Sport looks at the challenge Ruben Amorim faces reviving the fortunes of AC Milan.",
       "score_detail": {
-        "fresh": 0.3487399962687562,
+        "fresh": 0.3384332628292028,
         "trust": 1,
         "relevance": 0
       },
-      "score": 0.509
+      "score": 0.503
     },
     {
       "id": "https://bbc.co.uk/sport/football/articles/c94gnm3l2kryo?at_medium=RSS&at_campaign=rss",
@@ -2728,11 +2855,11 @@
       "en": "Jackson continues to prove a worthy Watkins replacement ",
       "text_for_match": "Jackson continues to prove a worthy Watkins replacement  Nicolas Jackson's hat-trick ended a six-game goal drought for Aston Villa. Nicolas Jackson's hat-trick ended a six-game goal drought for Aston Villa. ",
       "score_detail": {
-        "fresh": 0.22186449932578164,
+        "fresh": 0.21530747036805764,
         "trust": 1,
         "relevance": 0.6666666666666666
       },
-      "score": 0.5
+      "score": 0.496
     },
     {
       "id": "https://bbc.co.uk/news/articles/crq5vx7v8x6qo?at_medium=RSS&at_campaign=rss",
@@ -2748,11 +2875,11 @@
       "en": "Footballer's tooth repaired after on-pitch clash",
       "text_for_match": "Footballer's tooth repaired after on-pitch clash AFC Bournemouth's Amine Adli lost part of a front tooth as he scored with a header. AFC Bournemouth's Amine Adli lost part of a front tooth as he scored with a header.",
       "score_detail": {
-        "fresh": 0.2733445301209692,
+        "fresh": 0.2652660497652326,
         "trust": 1,
         "relevance": 0.3333333333333333
       },
-      "score": 0.497
+      "score": 0.492
     },
     {
       "id": "https://bbc.co.uk/sport/football/articles/cqdj1vzym0rpo?at_medium=RSS&at_campaign=rss",
@@ -2766,11 +2893,11 @@
       "en": "Cherki's perfect response serves as reminder of magical talent",
       "text_for_match": "Cherki's perfect response serves as reminder of magical talent After a spell on the sidelines, Rayan Cherki showcased his talent as holders Manchester City swept Bradford City aside to reach the Carabao Cup semi-finals. After a spell on the sidelines, Rayan Cherki showcased his talent as holders Manchester City swept Bradford City aside to reach the Carabao Cup semi-finals.",
       "score_detail": {
-        "fresh": 0.32245723769415724,
+        "fresh": 0.31292727029687845,
         "trust": 1,
         "relevance": 0
       },
-      "score": 0.493
+      "score": 0.488
     },
     {
       "id": "https://bbc.co.uk/news/articles/cqdjvv8zgrzdo?at_medium=RSS&at_campaign=rss",
@@ -2784,73 +2911,11 @@
       "en": "West Ham co-owner Sullivan faces new sexual misconduct claims",
       "text_for_match": "West Ham co-owner Sullivan faces new sexual misconduct claims The women accuse the billionaire businessman of sexual abuse and predatory behaviour - claims he denies. The women accuse the billionaire businessman of sexual abuse and predatory behaviour - claims he denies.",
       "score_detail": {
-        "fresh": 0.3183420551170989,
+        "fresh": 0.3089337086704728,
         "trust": 1,
         "relevance": 0
       },
-      "score": 0.491
-    },
-    {
-      "id": "https://bbc.co.uk/sport/football/videos/c8e39dd2w1x4o?at_medium=RSS&at_campaign=rss",
-      "ts": 1797197353000,
-      "url": "https://bbc.co.uk/sport/football/videos/c8e39dd2w1x4o?at_medium=RSS&at_campaign=rss",
-      "domain": "bbc.co.uk",
-      "trust": "bbc",
-      "tags": [
-        "復帰",
-        "好調"
-      ],
-      "players": [],
-      "ja": "Arsenal thrash Bournemouth to extend lead at top of table",
-      "en": "Arsenal thrash Bournemouth to extend lead at top of table",
-      "text_for_match": "Arsenal thrash Bournemouth to extend lead at top of table Martin Odegaard scores twice as Arsenal get their Premier League title defence back on track with an emphatic win against Bournemouth at Emirates Stadium. Martin Odegaard scores twice as Arsenal get their Premier League title defence back on track with an emphatic win against Bournemouth at Emirates Stadium.",
-      "score_detail": {
-        "fresh": 0.19955324606809258,
-        "trust": 1,
-        "relevance": 0.6666666666666666
-      },
-      "score": 0.486
-    },
-    {
-      "id": "https://bbc.co.uk/sport/football/videos/cq808mmg0k5no?at_medium=RSS&at_campaign=rss",
-      "ts": 1797197292000,
-      "url": "https://bbc.co.uk/sport/football/videos/cq808mmg0k5no?at_medium=RSS&at_campaign=rss",
-      "domain": "bbc.co.uk",
-      "trust": "bbc",
-      "tags": [
-        "好調"
-      ],
-      "players": [],
-      "ja": "Jackson hits hat-trick as Aston Villa demolish Coventry",
-      "en": "Jackson hits hat-trick as Aston Villa demolish Coventry",
-      "text_for_match": "Jackson hits hat-trick as Aston Villa demolish Coventry Nicolas Jackson scores a hat-trick as Aston Villa thrash Coventry City in the first Premier League game between the clubs for 25 years. Nicolas Jackson scores a hat-trick as Aston Villa thrash Coventry City in the first Premier League game between the clubs for 25 years.",
-      "score_detail": {
-        "fresh": 0.19952069661663963,
-        "trust": 1,
-        "relevance": 0.6666666666666666
-      },
-      "score": 0.486
-    },
-    {
-      "id": "https://bbc.co.uk/sport/football/videos/ck053dd930rpo?at_medium=RSS&at_campaign=rss",
-      "ts": 1797197274000,
-      "url": "https://bbc.co.uk/sport/football/videos/ck053dd930rpo?at_medium=RSS&at_campaign=rss",
-      "domain": "bbc.co.uk",
-      "trust": "bbc",
-      "tags": [
-        "復帰",
-        "好調"
-      ],
-      "players": [],
-      "ja": "O'Nien gets first Premier League goal as Sunderland draw with Forest",
-      "en": "O'Nien gets first Premier League goal as Sunderland draw with Forest",
-      "text_for_match": "O'Nien gets first Premier League goal as Sunderland draw with Forest Centre-back Luke O'Nien pops up with a rare strike to earn Sunderland a draw in an entertaining four-goal encounter with fellow strugglers Nottingham Forest. Centre-back Luke O'Nien pops up with a rare strike to earn Sunderland a draw in an entertaining four-goal encounter with fellow strugglers Nottingham Forest.",
-      "score_detail": {
-        "fresh": 0.1995110928749804,
-        "trust": 1,
-        "relevance": 0.6666666666666666
-      },
-      "score": 0.486
+      "score": 0.485
     },
     {
       "id": "https://bbc.co.uk/news/articles/cqm2j6yvey5go?at_medium=RSS&at_campaign=rss",
@@ -2864,11 +2929,11 @@
       "en": "Cyber attack hits Wolves FC TV streaming service",
       "text_for_match": "Cyber attack hits Wolves FC TV streaming service Several league clubs temporarily suspended video services after StreamAMG suffered a cyber attack. Several league clubs temporarily suspended video services after StreamAMG suffered a cyber attack.",
       "score_detail": {
-        "fresh": 0.3068845072783635,
+        "fresh": 0.2978147795525846,
         "trust": 1,
         "relevance": 0
       },
-      "score": 0.484
+      "score": 0.479
     },
     {
       "id": "https://bbc.co.uk/sport/football/articles/cwnv4017032no?at_medium=RSS&at_campaign=rss",
@@ -2882,11 +2947,11 @@
       "en": "Webb unpicks Newcastle penalty shout",
       "text_for_match": "Webb unpicks Newcastle penalty shout Howard Webb has backed the VAR over Newcastle's claims for a penalty in their 1-0 defeat to Sunderland earlier this month. Howard Webb has backed the VAR over Newcastle's claims for a penalty in their 1-0 defeat to Sunderland earlier this month.",
       "score_detail": {
-        "fresh": 0.30530552234862607,
+        "fresh": 0.29628246026759686,
         "trust": 1,
         "relevance": 0
       },
-      "score": 0.483
+      "score": 0.478
     },
     {
       "id": "https://bbc.co.uk/sport/football/articles/cmgqxw3pl2xeo?at_medium=RSS&at_campaign=rss",
@@ -2900,11 +2965,11 @@
       "en": "VAR made clear misjudgement on Gyokeres handball - Webb",
       "text_for_match": "VAR made clear misjudgement on Gyokeres handball - Webb Darren England's failure to award a penalty to Manchester City at Arsenal was a \"misjudgement in the moment\" and not an \"issue of courage\", Howard Webb says. Darren England's failure to award a penalty to Manchester City at Arsenal was a \"misjudgement in the moment\" and not an \"issue of courage\", Howard Webb says.",
       "score_detail": {
-        "fresh": 0.30529409238022537,
+        "fresh": 0.2962713681028286,
         "trust": 1,
         "relevance": 0
       },
-      "score": 0.483
+      "score": 0.478
     },
     {
       "id": "https://bbc.co.uk/sport/football/videos/cmkg5k408zyno?at_medium=RSS&at_campaign=rss",
@@ -2918,11 +2983,11 @@
       "en": "Players need 'one month of holiday, one month of pre-season'",
       "text_for_match": "Players need 'one month of holiday, one month of pre-season' Liverpool manager Andoni Iraola calls for more time off for players Liverpool manager Andoni Iraola calls for more time off for players\n",
       "score_detail": {
-        "fresh": 0.30509903248452264,
+        "fresh": 0.29608207304732564,
         "trust": 1,
         "relevance": 0
       },
-      "score": 0.483
+      "score": 0.478
     },
     {
       "id": "https://bbc.co.uk/sport/football/articles/c3702l1rr5k0o?at_medium=RSS&at_campaign=rss",
@@ -2936,11 +3001,11 @@
       "en": "Why Liverpool and Iraola must restore Anfield fear factor",
       "text_for_match": "Why Liverpool and Iraola must restore Anfield fear factor Liverpool have struggled at home this season but this week gives Andoni Iraola's side the chance to end the year at Anfield on a high. Liverpool have struggled at home this season but this week gives Andoni Iraola's side the chance to end the year at Anfield on a high.",
       "score_detail": {
-        "fresh": 0.30332475684723514,
+        "fresh": 0.2943602347164483,
         "trust": 1,
         "relevance": 0
       },
-      "score": 0.482
+      "score": 0.477
     },
     {
       "id": "https://bbc.co.uk/sport/videos/cj20qvn3d147o?at_medium=RSS&at_campaign=rss",
@@ -2954,29 +3019,11 @@
       "en": "Pochettino needs time but does Man Utd have any to spare?",
       "text_for_match": "Pochettino needs time but does Man Utd have any to spare? Pochettino doesn't have time to turn Manchester United around Pochettino doesn't have time to turn Manchester United around ",
       "score_detail": {
-        "fresh": 0.3026862478288961,
+        "fresh": 0.2937405963247113,
         "trust": 1,
         "relevance": 0
       },
-      "score": 0.482
-    },
-    {
-      "id": "https://bbc.co.uk/sport/football/articles/crwy8q7qqpq0o?at_medium=RSS&at_campaign=rss",
-      "ts": 1797348997000,
-      "url": "https://bbc.co.uk/sport/football/articles/crwy8q7qqpq0o?at_medium=RSS&at_campaign=rss",
-      "domain": "bbc.co.uk",
-      "trust": "bbc",
-      "tags": [],
-      "players": [],
-      "ja": "How ex-Hammers trainee found calling in football finance",
-      "en": "How ex-Hammers trainee found calling in football finance",
-      "text_for_match": "How ex-Hammers trainee found calling in football finance A former West Ham academy player tells BBC Bitesize careers how his passion for the game helped him find a new career in football finance. A former West Ham academy player tells BBC Bitesize careers how his passion for the game helped him find a new career in football finance.",
-      "score_detail": {
-        "fresh": 0.2993472554840636,
-        "trust": 1,
-        "relevance": 0
-      },
-      "score": 0.48
+      "score": 0.476
     },
     {
       "id": "https://bbc.co.uk/sport/football/articles/cvze7z958wpjo?at_medium=RSS&at_campaign=rss",
@@ -2992,11 +3039,29 @@
       "en": "Charity renews calls for temporary concussion subs",
       "text_for_match": "Charity renews calls for temporary concussion subs Head injury charity Headway reiterates its call for football to introduce temporary concussion substitutes. Head injury charity Headway reiterates its call for football to introduce temporary concussion substitutes.",
       "score_detail": {
-        "fresh": 0.24443048207526916,
+        "fresh": 0.23720653343099082,
         "trust": 1,
         "relevance": 0.3333333333333333
       },
-      "score": 0.48
+      "score": 0.476
+    },
+    {
+      "id": "https://bbc.co.uk/sport/football/articles/crwy8q7qqpq0o?at_medium=RSS&at_campaign=rss",
+      "ts": 1797348997000,
+      "url": "https://bbc.co.uk/sport/football/articles/crwy8q7qqpq0o?at_medium=RSS&at_campaign=rss",
+      "domain": "bbc.co.uk",
+      "trust": "bbc",
+      "tags": [],
+      "players": [],
+      "ja": "How ex-Hammers trainee found calling in football finance",
+      "en": "How ex-Hammers trainee found calling in football finance",
+      "text_for_match": "How ex-Hammers trainee found calling in football finance A former West Ham academy player tells BBC Bitesize careers how his passion for the game helped him find a new career in football finance. A former West Ham academy player tells BBC Bitesize careers how his passion for the game helped him find a new career in football finance.",
+      "score_detail": {
+        "fresh": 0.29050028524507093,
+        "trust": 1,
+        "relevance": 0
+      },
+      "score": 0.474
     },
     {
       "id": "https://bbc.co.uk/sport/videos/c8zx9z29zeyvo?at_medium=RSS&at_campaign=rss",
@@ -3012,11 +3077,11 @@
       "en": "The clash that ended Man City v Chelsea level!",
       "text_for_match": "The clash that ended Man City v Chelsea level! City v Chelsea: Guehi's push, Gvardiol's possible offside & a Colwill own-goal! City v Chelsea: Guehi's push, Gvardiol's possible offside & a Colwill own-goal!",
       "score_detail": {
-        "fresh": 0.238990798612037,
+        "fresh": 0.23192761548949672,
         "trust": 1,
         "relevance": 0.3333333333333333
       },
-      "score": 0.477
+      "score": 0.472
     },
     {
       "id": "https://bbc.co.uk/sport/football/articles/cmn90r30nj5wo?at_medium=RSS&at_campaign=rss",
@@ -3030,11 +3095,11 @@
       "en": "'Liability' Fernandes among those who should not be at Man Utd - Rooney",
       "text_for_match": "'Liability' Fernandes among those who should not be at Man Utd - Rooney Former Manchester United forward Wayne Rooney says captain Bruno Fernandes, Marcus Rashford, Luke Shaw and Harry Maguire should not still be at the club. Former Manchester United forward Wayne Rooney says captain Bruno Fernandes, Marcus Rashford, Luke Shaw and Harry Maguire should not still be at the club.",
       "score_detail": {
-        "fresh": 0.29172507454609337,
+        "fresh": 0.28310337180723316,
         "trust": 1,
         "relevance": 0
       },
-      "score": 0.475
+      "score": 0.47
     },
     {
       "id": "https://bbc.co.uk/sport/football/videos/cx5y1nvl08gvo?at_medium=RSS&at_campaign=rss",
@@ -3048,11 +3113,11 @@
       "en": "Dan Ndoye is being made a 'scapegoat', argues Forest fan",
       "text_for_match": "Dan Ndoye is being made a 'scapegoat', argues Forest fan Nottingham Forest fan Ellie Molloson argues Dan Ndoye is being unfairly used as a 'scapegoat', insisting there are bigger issues at the club than him. Nottingham Forest fan Ellie Molloson argues Dan Ndoye is being unfairly used as a 'scapegoat', insisting there are bigger issues at the club than him.",
       "score_detail": {
-        "fresh": 0.2886443602207243,
+        "fresh": 0.28011370554544945,
         "trust": 1,
         "relevance": 0
       },
-      "score": 0.473
+      "score": 0.468
     },
     {
       "id": "https://bbc.co.uk/sport/football/articles/cqx2xz5475pdo?at_medium=RSS&at_campaign=rss",
@@ -3066,11 +3131,11 @@
       "en": "Bradford expect 'world class' Man City opposition",
       "text_for_match": "Bradford expect 'world class' Man City opposition Bradford City boss Michael Duff says regardless of who Manchester City name in their team for Tuesday's Carabao Cup quarter-final his side will face \"world class\" opposition. Bradford City boss Michael Duff says regardless of who Manchester City name in their team for Tuesday's Carabao Cup quarter-final his side will face \"world class\" opposition.",
       "score_detail": {
-        "fresh": 0.2828387454785159,
+        "fresh": 0.2744796711331168,
         "trust": 1,
         "relevance": 0
       },
-      "score": 0.47
+      "score": 0.465
     },
     {
       "id": "https://bbc.co.uk/sport/articles/cr3wj7wg35pxo?at_medium=RSS&at_campaign=rss",
@@ -3084,47 +3149,11 @@
       "en": "Which Premier League players are close to yellow-card suspensions?",
       "text_for_match": "Which Premier League players are close to yellow-card suspensions? A total of 26 players are at risk of a one-match ban in the 2026-27 Premier League. A total of 26 players are at risk of a one-match ban in the 2026-27 Premier League.",
       "score_detail": {
-        "fresh": 0.2817825727538634,
+        "fresh": 0.2734547127539813,
         "trust": 1,
         "relevance": 0
       },
-      "score": 0.469
-    },
-    {
-      "id": "https://bbc.co.uk/sport/football/videos/cm0l3dpr9nwpo?at_medium=RSS&at_campaign=rss",
-      "ts": 1797322263000,
-      "url": "https://bbc.co.uk/sport/football/videos/cm0l3dpr9nwpo?at_medium=RSS&at_campaign=rss",
-      "domain": "bbc.co.uk",
-      "trust": "bbc",
-      "tags": [],
-      "players": [],
-      "ja": "'Spurs are not where we want to be' ",
-      "en": "'Spurs are not where we want to be' ",
-      "text_for_match": "'Spurs are not where we want to be'  Tottenham fan Kish Patel believes the defeat to Hull serves as a reality check for Spurs Tottenham fan Kish Patel believes the defeat to Hull serves as a reality check for Spurs",
-      "score_detail": {
-        "fresh": 0.27869354952954806,
-        "trust": 1,
-        "relevance": 0
-      },
-      "score": 0.467
-    },
-    {
-      "id": "https://bbc.co.uk/sport/football/articles/cm0l321z6lj7o?at_medium=RSS&at_campaign=rss",
-      "ts": 1797321072000,
-      "url": "https://bbc.co.uk/sport/football/articles/cm0l321z6lj7o?at_medium=RSS&at_campaign=rss",
-      "domain": "bbc.co.uk",
-      "trust": "bbc",
-      "tags": [],
-      "players": [],
-      "ja": "The Irishman thriving in Norway after leaving Liverpool",
-      "en": "The Irishman thriving in Norway after leaving Liverpool",
-      "text_for_match": "The Irishman thriving in Norway after leaving Liverpool Trent Kone-Doherty speaks to BBC Sport about leaving Liverpool, his move to Norway and his ambitions to play for the Republic of Ireland. Trent Kone-Doherty speaks to BBC Sport about leaving Liverpool, his move to Norway and his ambitions to play for the Republic of Ireland.",
-      "score_detail": {
-        "fresh": 0.2778073373318053,
-        "trust": 1,
-        "relevance": 0
-      },
-      "score": 0.467
+      "score": 0.464
     },
     {
       "id": "https://bbc.co.uk/sport/football/videos/cmx20z5e2dpgo?at_medium=RSS&at_campaign=rss",
@@ -3140,11 +3169,47 @@
       "en": "Crystal Palace fan hails 'real star of the show'",
       "text_for_match": "Crystal Palace fan hails 'real star of the show' Crystal Palace fan Ollie Thomas reserved special praise for Dario Osorio after the Chilean made his second Premier League start for the club, contributing two assists in the win against Man Utd Crystal Palace fan Ollie Thomas reserved special praise for Dario Osorio after the Chilean made his second Premier League start for the club, contributing two assists in the win against Man Utd",
       "score_detail": {
-        "fresh": 0.22227901321544302,
+        "fresh": 0.215709733629132,
         "trust": 1,
         "relevance": 0.3333333333333333
       },
-      "score": 0.467
+      "score": 0.463
+    },
+    {
+      "id": "https://bbc.co.uk/sport/football/videos/cm0l3dpr9nwpo?at_medium=RSS&at_campaign=rss",
+      "ts": 1797322263000,
+      "url": "https://bbc.co.uk/sport/football/videos/cm0l3dpr9nwpo?at_medium=RSS&at_campaign=rss",
+      "domain": "bbc.co.uk",
+      "trust": "bbc",
+      "tags": [],
+      "players": [],
+      "ja": "'Spurs are not where we want to be' ",
+      "en": "'Spurs are not where we want to be' ",
+      "text_for_match": "'Spurs are not where we want to be'  Tottenham fan Kish Patel believes the defeat to Hull serves as a reality check for Spurs Tottenham fan Kish Patel believes the defeat to Hull serves as a reality check for Spurs",
+      "score_detail": {
+        "fresh": 0.2704569831561563,
+        "trust": 1,
+        "relevance": 0
+      },
+      "score": 0.462
+    },
+    {
+      "id": "https://bbc.co.uk/sport/football/articles/cm0l321z6lj7o?at_medium=RSS&at_campaign=rss",
+      "ts": 1797321072000,
+      "url": "https://bbc.co.uk/sport/football/articles/cm0l321z6lj7o?at_medium=RSS&at_campaign=rss",
+      "domain": "bbc.co.uk",
+      "trust": "bbc",
+      "tags": [],
+      "players": [],
+      "ja": "The Irishman thriving in Norway after leaving Liverpool",
+      "en": "The Irishman thriving in Norway after leaving Liverpool",
+      "text_for_match": "The Irishman thriving in Norway after leaving Liverpool Trent Kone-Doherty speaks to BBC Sport about leaving Liverpool, his move to Norway and his ambitions to play for the Republic of Ireland. Trent Kone-Doherty speaks to BBC Sport about leaving Liverpool, his move to Norway and his ambitions to play for the Republic of Ireland.",
+      "score_detail": {
+        "fresh": 0.26959696225562846,
+        "trust": 1,
+        "relevance": 0
+      },
+      "score": 0.462
     },
     {
       "id": "https://bbc.co.uk/sport/football/articles/cvlyjp46gjgzo?at_medium=RSS&at_campaign=rss",
@@ -3158,31 +3223,11 @@
       "en": "The weird and wonderful phenomenon of 'positionless' players",
       "text_for_match": "The weird and wonderful phenomenon of 'positionless' players BBC Sport aims to highlight the weird and wonderful phenomenon of 'positionless' players and the thinking behind this approach. BBC Sport aims to highlight the weird and wonderful phenomenon of 'positionless' players and the thinking behind this approach.",
       "score_detail": {
-        "fresh": 0.2756826194532922,
+        "fresh": 0.2675350387254619,
         "trust": 1,
         "relevance": 0
       },
-      "score": 0.465
-    },
-    {
-      "id": "https://bbc.co.uk/sport/football/videos/c64gnvexqjk0o?at_medium=RSS&at_campaign=rss",
-      "ts": 1797201914000,
-      "url": "https://bbc.co.uk/sport/football/videos/c64gnvexqjk0o?at_medium=RSS&at_campaign=rss",
-      "domain": "bbc.co.uk",
-      "trust": "bbc",
-      "tags": [
-        "好調"
-      ],
-      "players": [],
-      "ja": "‘Dream game’ for Aston Villa and Manzambi 'fantastic'",
-      "en": "‘Dream game’ for Aston Villa and Manzambi 'fantastic'",
-      "text_for_match": "‘Dream game’ for Aston Villa and Manzambi 'fantastic' Aston Villa fan Amy Finley said they could've scored 'seven or eight' against Coventry. Aston Villa fan Amy Finley said they could've scored 'seven or eight' against Coventry. ",
-      "score_detail": {
-        "fresh": 0.20200208687996007,
-        "trust": 1,
-        "relevance": 0.3333333333333333
-      },
-      "score": 0.455
+      "score": 0.461
     },
     {
       "id": "https://bbc.co.uk/sport/football/articles/cmlyjld7l890o?at_medium=RSS&at_campaign=rss",
@@ -3196,11 +3241,11 @@
       "en": "De Zerbi's January dilemma as Tottenham striker problems laid bare",
       "text_for_match": "De Zerbi's January dilemma as Tottenham striker problems laid bare Tottenham have been linked with signing a striker and calls from fans to bolster the forward line are increasing. Tottenham have been linked with signing a striker and calls from fans to bolster the forward line are increasing.",
       "score_detail": {
-        "fresh": 0.2569081954810557,
+        "fresh": 0.24931547793334055,
         "trust": 1,
         "relevance": 0
       },
-      "score": 0.454
+      "score": 0.45
     },
     {
       "id": "https://bbc.co.uk/sport/football/videos/c6dx10wex2rro?at_medium=RSS&at_campaign=rss",
@@ -3214,31 +3259,11 @@
       "en": "What did you think of Rogers and Palmer's celebration? ",
       "text_for_match": "What did you think of Rogers and Palmer's celebration?  Rory Smith and Andros Townsend give their view on Morgan Rogers and Cole Palmer's joint celebration against Manchester City. Rory Smith and Andros Townsend give their view on Morgan Rogers and Cole Palmer's joint celebration against Manchester City.",
       "score_detail": {
-        "fresh": 0.2543263872259024,
+        "fresh": 0.2468099729693571,
         "trust": 1,
         "relevance": 0
       },
-      "score": 0.453
-    },
-    {
-      "id": "https://bbc.co.uk/sport/football/videos/cmr4g11qy16go?at_medium=RSS&at_campaign=rss",
-      "ts": 1797197284000,
-      "url": "https://bbc.co.uk/sport/football/videos/cmr4g11qy16go?at_medium=RSS&at_campaign=rss",
-      "domain": "bbc.co.uk",
-      "trust": "bbc",
-      "tags": [
-        "好調"
-      ],
-      "players": [],
-      "ja": "Brighton end winless run with victory against Everton",
-      "en": "Brighton end winless run with victory against Everton",
-      "text_for_match": "Brighton end winless run with victory against Everton Pascal Gross and Charalampos Kostoulas were on target as Brighton ende a four-match winless run in the Premier League with a deserved victory over a tepid Everton. Pascal Gross and Charalampos Kostoulas were on target as Brighton ende a four-match winless run in the Premier League with a deserved victory over a tepid Everton.",
-      "score_detail": {
-        "fresh": 0.1995164282299418,
-        "trust": 1,
-        "relevance": 0.3333333333333333
-      },
-      "score": 0.453
+      "score": 0.448
     },
     {
       "id": "https://bbc.co.uk/sport/football/videos/cqy7rz3dxjkgo?at_medium=RSS&at_campaign=rss",
@@ -3252,11 +3277,11 @@
       "en": "How much would it cost Man Utd if they were relegated?",
       "text_for_match": "How much would it cost Man Utd if they were relegated? Manchester United are at risk of being relegated from the Premier League, so how much would it actually cost them? Manchester United are at risk of being relegated from the Premier League, so how much would it actually cost them?",
       "score_detail": {
-        "fresh": 0.24038361485329499,
+        "fresh": 0.23327926815364142,
         "trust": 1,
         "relevance": 0
       },
-      "score": 0.444
+      "score": 0.44
     },
     {
       "id": "https://bbc.co.uk/sport/football/videos/c6grevppynygo?at_medium=RSS&at_campaign=rss",
@@ -3270,11 +3295,11 @@
       "en": "Man City charges appeal begins in London",
       "text_for_match": "Man City charges appeal begins in London The appeal against Manchester City's financial misconduct verdict will be heard by a three-member board appointed by the chair of the independent judicial panel Sir Gary Hickinbottom. The appeal against Manchester City's financial misconduct verdict will be heard by a three-member board appointed by the chair of the independent judicial panel Sir Gary Hickinbottom.\n\n\n",
       "score_detail": {
-        "fresh": 0.2399083919041257,
+        "fresh": 0.2328180900410662,
         "trust": 1,
         "relevance": 0
       },
-      "score": 0.444
+      "score": 0.44
     },
     {
       "id": "https://bbc.co.uk/sport/football/articles/cw5y1mxvv277o?at_medium=RSS&at_campaign=rss",
@@ -3288,11 +3313,11 @@
       "en": "Referee did not help but Wolves must find better answers",
       "text_for_match": "Referee did not help but Wolves must find better answers Wolves fan writer Emma Milton reflects on the 1-1 draw against Millwall. Wolves fan writer Emma Milton reflects on the 1-1 draw against Millwall.",
       "score_detail": {
-        "fresh": 0.2338453289200777,
+        "fresh": 0.22693421606508274,
         "trust": 1,
         "relevance": 0
       },
-      "score": 0.44
+      "score": 0.436
     },
     {
       "id": "https://bbc.co.uk/sport/football/articles/crjwj515151yo?at_medium=RSS&at_campaign=rss",
@@ -3306,11 +3331,11 @@
       "en": "How Man Utd defence has got worse - and a dilemma for January",
       "text_for_match": "How Man Utd defence has got worse - and a dilemma for January Manchester United can't stop conceding goals and it risks costing them their place in the Premier League. Manchester United can't stop conceding goals and it risks costing them their place in the Premier League.",
       "score_detail": {
-        "fresh": 0.23195695107791348,
+        "fresh": 0.2251016477293146,
         "trust": 1,
         "relevance": 0
       },
-      "score": 0.439
+      "score": 0.435
     },
     {
       "id": "https://bbc.co.uk/sport/football/videos/cq0k6l17zprjo?at_medium=RSS&at_campaign=rss",
@@ -3324,11 +3349,11 @@
       "en": "City appeal talk 'waste of energy' - Maresca",
       "text_for_match": "City appeal talk 'waste of energy' - Maresca Manchester City boss Enzo Maresca is choosing to focus on upcoming matches, rather than the start of their appeal against claims they breached Premier League financial rules. Manchester City boss Enzo Maresca is choosing to focus on upcoming matches, rather than the start of their appeal against claims they breached Premier League financial rules.",
       "score_detail": {
-        "fresh": 0.2319371025066095,
+        "fresh": 0.22508238576676148,
         "trust": 1,
         "relevance": 0
       },
-      "score": 0.439
+      "score": 0.435
     },
     {
       "id": "https://bbc.co.uk/sport/football/videos/c8r4gv5490x0o?at_medium=RSS&at_campaign=rss",
@@ -3342,11 +3367,11 @@
       "en": "'We'll be down there all season' - Man Utd fan on relegation",
       "text_for_match": "'We'll be down there all season' - Man Utd fan on relegation Manchester United fan Joe Smith is bracing himself for a relegation battle that could go \"down to the final day\". Manchester United fan Joe Smith is bracing himself for a relegation battle that could go \"down to the final day\".",
       "score_detail": {
-        "fresh": 0.2316253308564134,
+        "fresh": 0.2247798282799162,
         "trust": 1,
         "relevance": 0
       },
-      "score": 0.439
+      "score": 0.435
     },
     {
       "id": "https://bbc.co.uk/sport/football/articles/cj7520vd4pvgo?at_medium=RSS&at_campaign=rss",
@@ -3360,11 +3385,11 @@
       "en": "Man City lawyer Pannick 'confident' as appeal begins",
       "text_for_match": "Man City lawyer Pannick 'confident' as appeal begins Manchester City's appeal against an independent commission's verdict that they breached Premier League financial rules begins in central London. Manchester City's appeal against an independent commission's verdict that they breached Premier League financial rules begins in central London.",
       "score_detail": {
-        "fresh": 0.23118720517561894,
+        "fresh": 0.22435465105543098,
         "trust": 1,
         "relevance": 0
       },
-      "score": 0.439
+      "score": 0.435
     },
     {
       "id": "https://bbc.co.uk/sport/football/articles/c65y1mj5z9k1o?at_medium=RSS&at_campaign=rss",
@@ -3378,11 +3403,11 @@
       "en": "Red card and penalty calls correct in Forest draw at Hull - panel",
       "text_for_match": "Red card and penalty calls correct in Forest draw at Hull - panel Nottingham Forest felt that Nobel Mendy should have been sent off, and Hull City should not have been awarded a penalty at the MKM Stadium. Nottingham Forest felt that Nobel Mendy should have been sent off, and Hull City should not have been awarded a penalty at the MKM Stadium.  ",
       "score_detail": {
-        "fresh": 0.2283265445372977,
+        "fresh": 0.22157853496885505,
         "trust": 1,
         "relevance": 0
       },
-      "score": 0.437
+      "score": 0.433
     },
     {
       "id": "https://bbc.co.uk/sport/football/articles/cqgm3r4n2nk2o?at_medium=RSS&at_campaign=rss",
@@ -3396,11 +3421,11 @@
       "en": "Wolves 1-1 Millwall - the fans' verdicts",
       "text_for_match": "Wolves 1-1 Millwall - the fans' verdicts Supporters have their say after Wolves draw 1-1 with Millwall in the Championship on Saturday. Supporters have their say after Wolves draw 1-1 with Millwall in the Championship on Saturday.",
       "score_detail": {
-        "fresh": 0.2275323354286597,
+        "fresh": 0.22080779807925,
         "trust": 1,
         "relevance": 0
       },
-      "score": 0.437
+      "score": 0.432
     },
     {
       "id": "https://bbc.co.uk/news/articles/c6d018ygkkmpo?at_medium=RSS&at_campaign=rss",
@@ -3414,11 +3439,11 @@
       "en": "Mayor wants answers over match-day trains",
       "text_for_match": "Mayor wants answers over match-day trains Richard Parker calls the absence of trains to and from the Sky Blues' home ground \"unacceptable\". Richard Parker calls the absence of trains to and from the Sky Blues' home ground \"unacceptable\".",
       "score_detail": {
-        "fresh": 0.22733406319598817,
+        "fresh": 0.2206153856248445,
         "trust": 1,
         "relevance": 0
       },
-      "score": 0.436
+      "score": 0.432
     },
     {
       "id": "https://bbc.co.uk/sport/videos/cq62pkwwppp0o?at_medium=RSS&at_campaign=rss",
@@ -3432,11 +3457,11 @@
       "en": "Could Gibbs-White replace Fernandes?",
       "text_for_match": "Could Gibbs-White replace Fernandes? Is Morgan Gibbs-White the perfect Bruno Fernandes replacement for Manchester United? Is Morgan Gibbs-White the perfect Bruno Fernandes replacement for Manchester United?",
       "score_detail": {
-        "fresh": 0.22562433293671705,
+        "fresh": 0.21895618508463174,
         "trust": 1,
         "relevance": 0
       },
-      "score": 0.435
+      "score": 0.431
     },
     {
       "id": "https://bbc.co.uk/sport/football/articles/ckregr2ve17lo?at_medium=RSS&at_campaign=rss",
@@ -3450,11 +3475,11 @@
       "en": "West Ham 2-0 Bristol City - the fans' verdict",
       "text_for_match": "West Ham 2-0 Bristol City - the fans' verdict West Ham and Bristol City fans give their verdicts on the Hammers' 2-0 win over the Robins in the Championship on Saturday West Ham and Bristol City fans give their verdicts on the Hammers' 2-0 win over the Robins in the Championship on Saturday",
       "score_detail": {
-        "fresh": 0.2253776936667146,
+        "fresh": 0.21871683504224532,
         "trust": 1,
         "relevance": 0
       },
-      "score": 0.435
+      "score": 0.431
     },
     {
       "id": "https://bbc.co.uk/sport/football/videos/cm4gndezrprwo?at_medium=RSS&at_campaign=rss",
@@ -3468,11 +3493,11 @@
       "en": "Sunderland fan pays tribute to 'special' O'Nien achievement",
       "text_for_match": "Sunderland fan pays tribute to 'special' O'Nien achievement Sunderland fan Eleanor McCabe praises Luke O'Nien after the defender completed the set of scoring in all four top divisions of English league football Sunderland fan Eleanor McCabe praises Luke O'Nien after the defender completed the set of scoring in all four top divisions of English league football",
       "score_detail": {
-        "fresh": 0.22119566772073124,
+        "fresh": 0.2146584055495615,
         "trust": 1,
         "relevance": 0
       },
-      "score": 0.433
+      "score": 0.429
     },
     {
       "id": "https://bbc.co.uk/news/articles/c6lymezj85kyo?at_medium=RSS&at_campaign=rss",
@@ -3486,137 +3511,11 @@
       "en": "Brighton's skating rebels join forces with Albion",
       "text_for_match": "Brighton's skating rebels join forces with Albion A Brighton skate brand with a rebellious past joins forces with the Premier League club. A Brighton skate brand with a rebellious past joins forces with the Premier League club.",
       "score_detail": {
-        "fresh": 0.21719866854061146,
+        "fresh": 0.2107795345037205,
         "trust": 1,
         "relevance": 0
       },
-      "score": 0.43
-    },
-    {
-      "id": "https://bbc.co.uk/sport/football/videos/c6742kq01832o?at_medium=RSS&at_campaign=rss",
-      "ts": 1797205373000,
-      "url": "https://bbc.co.uk/sport/football/videos/c6742kq01832o?at_medium=RSS&at_campaign=rss",
-      "domain": "bbc.co.uk",
-      "trust": "bbc",
-      "tags": [],
-      "players": [],
-      "ja": "'They're in a relegation fight' - Rooney's warning to Man Utd",
-      "en": "'They're in a relegation fight' - Rooney's warning to Man Utd",
-      "text_for_match": "'They're in a relegation fight' - Rooney's warning to Man Utd Former Manchester United striker Wayne Rooney says the club have \"problems at both ends of the pitch\" and \"are in a relegation fight\". Former Manchester United striker Wayne Rooney says the club have \"problems at both ends of the pitch\" and \"are in a relegation fight\".",
-      "score_detail": {
-        "fresh": 0.20387927172342588,
-        "trust": 1,
-        "relevance": 0
-      },
-      "score": 0.422
-    },
-    {
-      "id": "https://bbc.co.uk/sport/football/articles/c6x28zwg58xqo?at_medium=RSS&at_campaign=rss",
-      "ts": 1797204233000,
-      "url": "https://bbc.co.uk/sport/football/articles/c6x28zwg58xqo?at_medium=RSS&at_campaign=rss",
-      "domain": "bbc.co.uk",
-      "trust": "bbc",
-      "tags": [],
-      "players": [],
-      "ja": "Defensive shambles and missed chances - Man Utd survival in serious doubt",
-      "en": "Defensive shambles and missed chances - Man Utd survival in serious doubt",
-      "text_for_match": "Defensive shambles and missed chances - Man Utd survival in serious doubt Manchester United are facing up to the real prospect of being bottom of the Premier League on Christmas Day. Manchester United are facing up to the real prospect of being bottom of the Premier League on Christmas Day.",
-      "score_detail": {
-        "fresh": 0.20325867915634452,
-        "trust": 1,
-        "relevance": 0
-      },
-      "score": 0.422
-    },
-    {
-      "id": "https://bbc.co.uk/sport/football/articles/cmp86d7w44wpo?at_medium=RSS&at_campaign=rss",
-      "ts": 1797203944000,
-      "url": "https://bbc.co.uk/sport/football/articles/cmp86d7w44wpo?at_medium=RSS&at_campaign=rss",
-      "domain": "bbc.co.uk",
-      "trust": "bbc",
-      "tags": [],
-      "players": [],
-      "ja": "'Inconsistent but electric' - why future looks bright for Emery's new Villa",
-      "en": "'Inconsistent but electric' - why future looks bright for Emery's new Villa",
-      "text_for_match": "'Inconsistent but electric' - why future looks bright for Emery's new Villa Match of the Day pundit Danny Murphy explains why he is confident Aston Villa's new-look team will improve dramatically as the season continues. Match of the Day pundit Danny Murphy explains why he is confident Aston Villa's new-look team will improve dramatically as the season continues.",
-      "score_detail": {
-        "fresh": 0.20310165386896734,
-        "trust": 1,
-        "relevance": 0
-      },
-      "score": 0.422
-    },
-    {
-      "id": "https://bbc.co.uk/sport/football/videos/cmn4k5q717g9o?at_medium=RSS&at_campaign=rss",
-      "ts": 1797203684000,
-      "url": "https://bbc.co.uk/sport/football/videos/cmn4k5q717g9o?at_medium=RSS&at_campaign=rss",
-      "domain": "bbc.co.uk",
-      "trust": "bbc",
-      "tags": [],
-      "players": [],
-      "ja": "‘The lowest point in a season of lows’ - Man Utd fan",
-      "en": "‘The lowest point in a season of lows’ - Man Utd fan",
-      "text_for_match": "‘The lowest point in a season of lows’ - Man Utd fan Man Utd fan Jay Motty says the club are 'in relegation form'. Man Utd fan Jay Motty says the club are 'in relegation form'. ",
-      "score_detail": {
-        "fresh": 0.20296048910675432,
-        "trust": 1,
-        "relevance": 0
-      },
-      "score": 0.422
-    },
-    {
-      "id": "https://bbc.co.uk/iplayer/episode/m002p1mb?at_mid=UMAbG2lMNF&at_campaign=Jaws&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m002p1mb&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Jaws&at_bbc_team=BBC&at_creation=Film",
-      "ts": 1797202813000,
-      "url": "https://bbc.co.uk/iplayer/episode/m002p1mb?at_mid=UMAbG2lMNF&at_campaign=Jaws&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m002p1mb&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Jaws&at_bbc_team=BBC&at_creation=Film",
-      "domain": "bbc.co.uk",
-      "trust": "bbc",
-      "tags": [],
-      "players": [],
-      "ja": "Steven Spielberg's jaw-dropping shark classic",
-      "en": "Steven Spielberg's jaw-dropping shark classic",
-      "text_for_match": "Steven Spielberg's jaw-dropping shark classic You'll never go in the water again... Steven Spielberg's iconic blockbuster with bite You'll never go in the water again... Steven Spielberg's iconic blockbuster with bite",
-      "score_detail": {
-        "fresh": 0.2024883016607702,
-        "trust": 1,
-        "relevance": 0
-      },
-      "score": 0.421
-    },
-    {
-      "id": "https://bbc.co.uk/sport/football/videos/cr5y199ld370o?at_medium=RSS&at_campaign=rss",
-      "ts": 1797197820000,
-      "url": "https://bbc.co.uk/sport/football/videos/cr5y199ld370o?at_medium=RSS&at_campaign=rss",
-      "domain": "bbc.co.uk",
-      "trust": "bbc",
-      "tags": [],
-      "players": [],
-      "ja": "Man Utd stay in relegation zone after defeat by bottom side Palace",
-      "en": "Man Utd stay in relegation zone after defeat by bottom side Palace",
-      "text_for_match": "Man Utd stay in relegation zone after defeat by bottom side Palace Manchester United remain in the Premier League relegation zone after Jean-Philippe Mateta's double secures a priceless victory for bottom club Crystal Palace. Manchester United remain in the Premier League relegation zone after Jean-Philippe Mateta's double secures a priceless victory for bottom club Crystal Palace.",
-      "score_detail": {
-        "fresh": 0.1998026121329054,
-        "trust": 1,
-        "relevance": 0
-      },
-      "score": 0.42
-    },
-    {
-      "id": "https://bbc.co.uk/sport/football/articles/c64gnvw975nyo?at_medium=RSS&at_campaign=rss",
-      "ts": 1797195691000,
-      "url": "https://bbc.co.uk/sport/football/articles/c64gnvw975nyo?at_medium=RSS&at_campaign=rss",
-      "domain": "bbc.co.uk",
-      "trust": "bbc",
-      "tags": [],
-      "players": [],
-      "ja": "Who 'blended into the bleakness'? Player ratings for Crystal Palace v Man Utd",
-      "en": "Who 'blended into the bleakness'? Player ratings for Crystal Palace v Man Utd",
-      "text_for_match": "Who 'blended into the bleakness'? Player ratings for Crystal Palace v Man Utd Crystal Palace beat Man Utd in the battle of the Premier League's bottom two - player ratings Crystal Palace beat Man Utd in the battle of the Premier League's bottom two - player ratings",
-      "score_detail": {
-        "fresh": 0.19866830259653426,
-        "trust": 1,
-        "relevance": 0
-      },
-      "score": 0.419
+      "score": 0.426
     }
   ]
 }
